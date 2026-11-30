@@ -3028,6 +3028,6 @@
     }
   ],
   "source": "Yahoo Finance chart API range=1y (completed daily close)",
-  "generated_at": "2026-11-30T04:17:29.077Z",
-  "warning": "部分TMF在线更新失败，已使用既有数据: TMF: Client network socket disconnected before secure TLS connection was established"
+  "generated_at": "2026-11-30T07:20:13.330Z",
+  "warning": "部分TMF在线更新失败，已使用既有数据: TMF: HTTP 429"
 }
