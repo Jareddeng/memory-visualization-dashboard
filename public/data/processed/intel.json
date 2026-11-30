@@ -267,6 +267,25 @@
       "review_date": "2026-12-27"
     },
     {
+      "id": "2026-11-27-google-tpu10-hbm5-custom",
+      "type": "产业链跟踪",
+      "impact": "bullish",
+      "date": "2026-11-27",
+      "title": "传谷歌第10代TPU配备512GB定制HBM5，联发科设计base die",
+      "product": "HBM5,DRAM",
+      "source": "科创板日报",
+      "url": "https://www.cls.cn/detail/2546899",
+      "summary": "韩媒Economy Tribune 11月27日爆料：谷歌计划为第10代TPU（代号Quillfish）配备512GB定制HBM5内存，单芯片容量约为现役TPU Ironwood（192GB HBM3e）的2.7倍；联发科被视为SerDes与HBM基础裸片（base die）设计的有力候选，封装有望沿用英特尔EMIB-T，量产时间点在2029年。截至报道，谷歌、联发科及存储厂商均未确认。背景：英伟达明年旗舰Rubin Ultra单芯片内存缩至192GB，与谷歌的扩容路线形成鲜明分歧。",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "longer",
+      "transmission_path": "下游云厂商自研ASIC（谷歌TPU）以单芯片大容量HBM5（512GB）为差异化方向，锁定2029年HBM5量产窗口的定制产能需求；联发科参与base die设计、英特尔EMIB-T进入封装环节，意味着HBM规格定义权部分从存储原厂向芯片设计方转移，三星、SK Hynix、美光的HBM高毛利逻辑裸片环节面临价值分配变化；若模式跑通，2029年前后HBM5需求能见度增强，支撑原厂先进HBM产能预留。",
+      "confidence": "medium",
+      "action": "deep_tracking",
+      "review_date": "2026-12-27"
+    },
+    {
       "id": "2026-11-26-samsung-sk-hynix-ymtc-xtacking",
       "type": "重大事件",
       "impact": "neutral",
