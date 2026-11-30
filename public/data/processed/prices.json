@@ -5663,6 +5663,12 @@
               "price": 42.71,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-11-30",
+              "price": 42.43,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -11319,6 +11325,12 @@
             {
               "date": "2026-11-26",
               "price": 31.28,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-11-27",
+              "price": 30.89,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
             }
@@ -16982,7 +16994,13 @@
             },
             {
               "date": "2026-11-27",
-              "price": 76.88,
+              "price": 76.63,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-11-30",
+              "price": 76.13,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
             }
@@ -22643,6 +22661,12 @@
               "price": 58.43,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-11-27",
+              "price": 57.93,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -28298,7 +28322,13 @@
             },
             {
               "date": "2026-11-27",
-              "price": 60.57,
+              "price": 60.33,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-11-30",
+              "price": 60,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
             }
@@ -28312,12 +28342,6 @@
           "spec": "DDR4 8Gb",
           "unit": "USD",
           "points": [
-            {
-              "date": "2023-01-31",
-              "price": 4.14,
-              "source": "WIND",
-              "note": "Imported from local workbook. Confirm unit/source before production use."
-            },
             {
               "date": "2023-03-01",
               "price": 16.5,
@@ -28575,6 +28599,12 @@
               "price": 148,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-10-01",
+              "price": 170,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -28819,6 +28849,12 @@
             {
               "date": "2026-09-01",
               "price": 26,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-10-01",
+              "price": 27.5,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
             }
@@ -29085,6 +29121,12 @@
               "price": 52,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-10-01",
+              "price": 54,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -29092,12 +29134,6 @@
           "spec": "DDR4 16Gb",
           "unit": "USD",
           "points": [
-            {
-              "date": "2023-01-31",
-              "price": 2.59,
-              "source": "WIND",
-              "note": "Imported from local workbook. Confirm unit/source before production use."
-            },
             {
               "date": "2023-03-01",
               "price": 32,
@@ -29355,6 +29391,12 @@
               "price": 275,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-10-01",
+              "price": 310,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -29362,12 +29404,6 @@
           "spec": "DDR5 8Gb",
           "unit": "USD",
           "points": [
-            {
-              "date": "2023-01-31",
-              "price": 2.98,
-              "source": "WIND",
-              "note": "Imported from local workbook. Confirm unit/source before production use."
-            },
             {
               "date": "2023-03-01",
               "price": 18.98,
@@ -29623,6 +29659,12 @@
             {
               "date": "2026-09-01",
               "price": 133,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-10-01",
+              "price": 165,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
             }
@@ -32937,6 +32979,12 @@
               "price": 20.783,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-11-23",
+              "price": 20.9,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -36243,6 +36291,12 @@
               "price": 44.578,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-11-23",
+              "price": 44.713,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         }
@@ -36505,6 +36559,12 @@
               "price": 18.21,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-10-30",
+              "price": 18.21,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -36748,6 +36808,12 @@
             },
             {
               "date": "2026-09-30",
+              "price": 23.53,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-10-30",
               "price": 23.53,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
