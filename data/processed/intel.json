@@ -1,6 +1,25 @@
 {
   "records": [
     {
+      "id": "2026-11-30-jpm-asml-euv-memory-demand",
+      "type": "行业分析",
+      "impact": "bullish",
+      "date": "2026-11-30",
+      "title": "摩根大通将ASML列为欧洲硬件首选：存储扩产使EUV设备需求上修",
+      "product": "EUV,半导体设备,DRAM",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4677300-asml-takes-advantage-of-memory-crunch-as-euv-tools-remain-critical-jpm",
+      "summary": "摩根大通研报将ASML列为欧洲硬件股首选，认为存储芯片供应紧缺正推高先进制程产能需求，EUV光刻设备仍是解决产能瓶颈的关键；以ASML设备出货作为行业产能proxy，预计其2026年EUV出货量较此前预期多出14台、2027年多出26台。ASML股价自6月30日历史高点1989美元已累计回落32%。",
+      "importance": "B",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "transmission_path": "存储芯片长期供不应求、原厂与客户持续锁定长期供应 → DRAM原厂上调扩产计划并争抢先进制程设备 → EUV设备出货预期上修、ASML订单能见度延长 → 上游光刻设备交付节奏成为存储产能扩张的关键约束",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2026-12-30"
+    },
+    {
       "id": "2026-11-29-bok-korea-semiconductor-value-added",
       "type": "行业分析",
       "impact": "neutral",
