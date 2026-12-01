@@ -1535,6 +1535,32 @@ h2 {
   height: clamp(320px, 58cqw, 540px);
 }
 
+.us-liquidity-monitor {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+
+.liquidity-chart-axes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.liquidity-source {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.liquidity-source a {
+  color: var(--teal);
+}
+
 @media (max-width: 1180px) {
   .macro-chart-grid {
     grid-template-columns: 1fr;

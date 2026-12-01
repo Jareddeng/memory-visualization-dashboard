@@ -6,6 +6,7 @@ import XLSX from "xlsx";
 import { loadAShareData, loadCrowdingData } from "./a-share-data.mjs";
 import { loadMacroData } from "./macro-data.mjs";
 import { loadUsMarketData } from "./us-market-data.mjs";
+import { fetchSrfRates } from "./us-liquidity-data.mjs";
 import { dedupeIntel, assertUniqueIntelUrls } from "../src/intel-quality.mjs";
 
 const root = process.cwd();
@@ -49,7 +50,9 @@ const aShareWorkbook = path.join(root, "edb_data", "A股-总表.xlsx");
 const aShare = loadAShareData(aShareWorkbook);
 aShare.crowding = loadCrowdingData(aShareWorkbook);
 const macro = loadMacroData(path.join(root, "edb_data"));
-const usMarket = loadUsMarketData(path.join(root, "edb_data", "美股-总表.xlsx"), await readExistingJson("us-market.json") ?? {});
+const previousUsMarket = await readExistingJson("us-market.json") ?? {};
+const srf = await fetchSrfRates(previousUsMarket.liquidity?.srf);
+const usMarket = loadUsMarketData(path.join(root, "edb_data", "美股-总表.xlsx"), previousUsMarket, srf);
 const reports = await loadReports();
 const trackers = await loadTrackers();
 const intel = await loadIntel();

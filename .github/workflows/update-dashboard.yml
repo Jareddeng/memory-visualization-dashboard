@@ -39,6 +39,9 @@ jobs:
       - name: Import reports
         run: npm run import:reports
 
+      - name: Test US market and liquidity data
+        run: node --test scripts/us-market-data.test.mjs scripts/us-liquidity-data.test.mjs
+
       - name: updateData
         run: npm run generate:data
 

@@ -19,7 +19,7 @@ test("pairs valid dates only, mapping columns by indicator ID", () => {
 
 test("uses workbook calendar dates and positive paired observations", () => {
   const data = loadUsMarketData("edb_data/美股-总表.xlsx");
-  for (const points of Object.values(data)) {
+  for (const points of [data.volatility, data.performance]) {
     assert.ok(points.length > 100);
     assert.ok(points.every((point, i) => point.left > 0 && point.right > 0 && (!i || point.date > points[i - 1].date)));
   }

@@ -1,4 +1,5 @@
 import XLSX from "xlsx";
+import { loadUsLiquidityData } from "./us-liquidity-data.mjs";
 
 const charts = [
   { id: "volatility", sheet: "美股-股债波动率", left: "C7536898", right: "G0003892" },
@@ -34,9 +35,9 @@ export function pairedRows(rows, leftId, rightId, date1904 = false) {
   return [...points.values()].sort((a, b) => a.date.localeCompare(b.date));
 }
 
-export function loadUsMarketData(file, previous = {}) {
+export function loadUsMarketData(file, previous = {}, srf = previous.liquidity?.srf) {
   const workbook = XLSX.readFile(file);
-  return Object.fromEntries(charts.map(({ id, sheet, left, right }) => {
+  const result = Object.fromEntries(charts.map(({ id, sheet, left, right }) => {
     const source = workbook.Sheets[sheet];
     if (!source) throw new Error(`Missing worksheet: ${sheet}`);
     const points = pairedRows(XLSX.utils.sheet_to_json(source, { header: 1, defval: null }), left, right, workbook.Workbook?.WBProps?.date1904);
@@ -47,4 +48,7 @@ export function loadUsMarketData(file, previous = {}) {
     for (const point of points) merged.set(point.date, point);
     return [id, [...merged.values()].sort((a, b) => a.date.localeCompare(b.date))];
   }));
+  const liquidity = loadUsLiquidityData(workbook, srf) ?? previous.liquidity;
+  if (liquidity) result.liquidity = liquidity;
+  return result;
 }

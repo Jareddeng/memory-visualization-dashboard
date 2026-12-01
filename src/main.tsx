@@ -8,6 +8,7 @@ import { BarChart, LineChart } from "echarts/charts";
 import { CanvasRenderer } from "echarts/renderers";
 import "./styles.css";
 import { MacroCalendar, macroCommentarySearchEntries, type MacroCalendarData } from "./MacroCalendar";
+import { liquidityGroups, type LiquidityChartDefinition } from "./us-liquidity-config.mjs";
 
 echarts.use([DataZoomComponent, GridComponent, LegendComponent, TitleComponent, TooltipComponent, BarChart, LineChart, CanvasRenderer]);
 
@@ -384,7 +385,7 @@ type AppData = {
   metadata: Metadata;
 };
 
-type PageKey = "overview" | "markets" | "industry" | "reports" | "intel" | "macro-calendar";
+type PageKey = "overview" | "markets" | "industry" | "reports" | "intel" | "macro-calendar" | "liquidity";
 type SectorKey = "tech" | "a-share" | "macro" | "us";
 
 type IntelRecord = {
@@ -501,7 +502,10 @@ const IntelTableContext = React.createContext<{
 
 const DATA_LOAD_TIMEOUT_MS = 8_000;
 type JsonResult<T> = { data: T | null; error: string | null };
-type UsMarketPayload = Record<typeof usMarketCharts[number]["id"], UsMarketPoint[]>;
+type LiquidityChartData = { points: Array<{ date: string; values: Array<number | null> }>; missingSeries?: string[] };
+type UsMarketPayload = Record<typeof usMarketCharts[number]["id"], UsMarketPoint[]> & {
+  liquidity?: { charts: Record<string, LiquidityChartData>; srf: { source: string; fetchedAt?: string | null; warning?: string } };
+};
 
 function useJson<T>(url: string): JsonResult<T> {
   const [data, setData] = React.useState<T | null>(null);
@@ -1297,6 +1301,7 @@ function PageNav({ activeSector, activePage, onNavigate }: { activeSector: Secto
   ];
   const usPages: PageNavItem[] = [
     { key: "overview", label: "概览", detail: "纳指 / 标普500 / 道指" },
+    { key: "liquidity", label: "流动性监控", detail: "在岸 / 离岸 / 企业债", subItems: liquidityGroups.map((group) => ({ label: group.title, anchorId: `us-liquidity-${group.id}`, children: group.charts.map(({ id, title }) => ({ label: title, anchorId: `us-liquidity-${id}` })) })) },
     { key: "markets", label: "市场图表", detail: "股债波动率 / 股债表现", subItems: usMarketCharts.map(({ id, title }) => ({ label: title, anchorId: `us-market-${id}` })) },
   ];
   const pages = activeSector === "tech" ? techPages : activeSector === "a-share" ? aSharePages : activeSector === "macro" ? macroPages : usPages;
@@ -1410,10 +1415,10 @@ function UsMarketPage({ page, indices, market }: { page: PageKey; indices: JsonR
       <img src="./assets/storage-supply-chain.png" alt="市场研究背景" />
       <div className="hero-overlay"><div>
         <p className="eyebrow">US EQUITY / TREASURIES</p>
-        <h1>美股可视化看板</h1>
+        <h1>{page === "liquidity" ? "美股流动性监控" : "美股可视化看板"}</h1>
       </div></div>
     </section>
-    {page === "markets" ? <UsMarketCharts {...market} /> : <UsIndexOverview {...indices} />}
+    {page === "liquidity" ? <UsLiquidityMonitor {...market} /> : page === "markets" ? <UsMarketCharts {...market} /> : <UsIndexOverview {...indices} />}
   </>;
 }
 
@@ -1453,6 +1458,56 @@ function makeUsMarketOption(chart: typeof usMarketCharts[number], points: UsMark
       { type: "line", name: `${chart.right}（右轴）`, yAxisIndex: 1, showSymbol: false, data: points.map((point) => point.right), tooltip: { valueFormatter: (value: unknown) => `${value}${chart.rightUnit}` } },
     ],
   };
+}
+
+function makeLiquidityOption(chart: LiquidityChartDefinition, data: LiquidityChartData): echarts.EChartsCoreOption {
+  const palette = ["#247aaf", "#c75a38", "#168578", "#a77818", "#7b5e9e"];
+  return {
+    color: palette,
+    grid: { left: 66, right: chart.rightUnit ? 66 : 24, top: 38, bottom: 106 },
+    tooltip: { trigger: "axis", confine: true },
+    legend: { bottom: 0, left: 4, right: 4, type: "plain", itemWidth: 16, itemHeight: 9, textStyle: { fontSize: 11 } },
+    xAxis: { type: "category", boundaryGap: false, data: data.points.map(({ date }) => chart.monthly ? date.slice(0, 7) : date), axisLabel: { hideOverlap: true, color: "#607086" } },
+    yAxis: [
+      { type: "value", name: chart.unit, scale: true, axisLabel: { color: "#607086" }, nameTextStyle: { color: "#607086" }, splitLine: { lineStyle: { color: "#e3e8ee" } } },
+      ...(chart.rightUnit ? [{ type: "value", name: chart.rightUnit, position: "right", scale: true, axisLabel: { color: "#607086", formatter: "{value}%" }, splitLine: { show: false } }] : []),
+    ],
+    dataZoom: [{ type: "slider", bottom: 50, height: 18, start: 0, end: 100 }, { type: "inside" }],
+    series: chart.series.map((series, index) => ({
+      type: "line", name: series.name,
+      yAxisIndex: series.axis ?? 0, showSymbol: false, connectNulls: false, sampling: "none",
+      step: chart.id === "corridor" && ["rrp-rate", "iorb", "srf"].includes(series.key) ? "end" : undefined,
+      lineStyle: { width: 1.8, type: series.axis ? "dashed" : "solid" },
+      data: data.points.map((point) => point.values[index]),
+      tooltip: { valueFormatter: (value: unknown) => typeof value === "number" ? `${value.toLocaleString("zh-CN", { maximumFractionDigits: 3 })} ${series.axis ? chart.rightUnit : chart.unit}` : "—" },
+    })),
+  };
+}
+
+function UsLiquidityMonitor({ data, error }: JsonResult<UsMarketPayload>) {
+  const liquidity = data?.liquidity;
+  return <section className="us-liquidity-monitor" aria-label="流动性监控">
+    {liquidity?.srf.warning ? <div className="warning"><AlertTriangle size={16} />{liquidity.srf.warning}</div> : null}
+    {liquidityGroups.map((group) => <section className="macro-country-section" aria-labelledby={`us-liquidity-${group.id}`} key={group.id}>
+      <h2 className="macro-country-heading" id={`us-liquidity-${group.id}`}>{group.title}</h2>
+      <div className="macro-chart-grid">
+        {group.charts.map((chart) => {
+          const chartData = liquidity?.charts[chart.id];
+          const latest = chartData?.points.at(-1)?.date;
+          return <article className="panel macro-chart-panel us-market-chart-panel" id={`us-liquidity-${chart.id}`} key={chart.id}>
+            <div className="macro-chart-head"><h3>{chart.title}</h3><span>{latest ? `截至 ${chart.monthly ? latest.slice(0, 7) : latest}` : "待更新"}</span></div>
+            {chart.rightUnit ? <div className="liquidity-chart-axes">
+              <span>左轴：{chart.series.filter((series) => !series.axis).map(({ name }) => name).join(" / ")}（{chart.unit}）</span>
+              <span>右轴：{chart.series.filter((series) => series.axis).map(({ name }) => name).join(" / ")}（{chart.rightUnit}）</span>
+            </div> : null}
+            {chartData?.points.length ? <Chart option={makeLiquidityOption(chart, chartData)} observeSize /> : <p className="a-share-source-note">{error || data ? "暂无有效数据" : "正在加载"}</p>}
+            {chartData?.missingSeries?.length ? <p className="a-share-source-note">暂缺：{chartData.missingSeries.join("、")}</p> : null}
+            {chart.id === "corridor" ? <p className="liquidity-source">Wind · SRF：<a href="https://www.newyorkfed.org/markets/desk-operations/repo" target="_blank" rel="noreferrer">纽约联储</a></p> : null}
+          </article>;
+        })}
+      </div>
+    </section>)}
+  </section>;
 }
 
 function UsMarketCharts({ data, error }: JsonResult<UsMarketPayload>) {
@@ -4384,6 +4439,7 @@ function searchDashboard(data: AppData, records: IntelRecord[], query: string, t
     }
   }
   usMarketCharts.forEach(({ id, title, left, right }) => items.push({ type: "美股图表", title, detail: `${left} / ${right}`, haystack: `美股 ${title} ${left} ${right}`, target: { sector: "us", page: "markets", anchorId: `us-market-${id}` } }));
+  liquidityGroups.forEach((group) => group.charts.forEach((chart) => items.push({ type: "流动性监控", title: chart.title, detail: `${group.title} · ${chart.unit}`, haystack: `美股 美国 流动性 ${group.title} ${chart.title} ${chart.series.map(({ name }) => name).join(" ")}`, target: { sector: "us", page: "liquidity", anchorId: `us-liquidity-${chart.id}` } })));
   (data.trackers.a_share_research_views?.issues ?? []).forEach((issue) => items.push({ type: "A股观点", title: issue.title, date: issue.date, detail: `${issue.date} · ${researchStance(issue).label}`, haystack: `A股 研报 观点 ${issue.title} ${issue.assessment ? [issue.assessment.summary, ...issue.assessment.support, ...issue.assessment.pressure].join(" ") : ""} ${issue.topics.map((topic) => `${topic.title} ${topic.points.join(" ")}`).join(" ")}`, target: { sector: "a-share", page: "reports", researchId: issue.id, anchorId: "a-share-research" } }));
   data.aShareIndices.latest.forEach((index) => items.push({
     type: "A股指数", title: index.name, date: index.date,
