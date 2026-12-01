@@ -5669,6 +5669,12 @@
               "price": 42.43,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-12-01",
+              "price": 42.11,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -17003,6 +17009,12 @@
               "price": 76.13,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-12-01",
+              "price": 75.88,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -28329,6 +28341,12 @@
             {
               "date": "2026-11-30",
               "price": 60,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-12-01",
+              "price": 59.77,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
             }
