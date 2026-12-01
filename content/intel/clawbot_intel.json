@@ -17258,6 +17258,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2026-12-07"
+    },
+    {
+      "id": "2026-11-30-trendforce-nand-wafer-price-decline",
+      "date": "2026-11-30",
+      "type": "产品数据",
+      "impact": "bearish",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "title": "TrendForce：11月NAND Flash晶圆合约价全线首度转跌",
+      "product": "NAND",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261201104424629800",
+      "summary": "TrendForce月度数据显示，2026年11月NAND Flash晶圆合约价结束自2025年底以来的急涨与高位盘整，全线首度转跌。消费端需求疲软、模组厂库存与资金承压，叠加降级物料以pseudo模式替代及现货抛售，削弱原厂议价力，短期仍有续跌风险。利基型闪存中SLC受车用、工控需求支撑续涨，MLC合约价全线转跌约8%。同期PC用DDR4合约均价升至28美元但环比涨幅收窄至1.8%，服务器DRAM年末合约价仍维持上涨。",
+      "transmission_path": "NAND晶圆合约价转跌→原厂NAND营收与利润率承压→模组厂库存面临减值风险→消费级SSD价格有望回落→下游终端厂商成本压力边际缓解；服务器DRAM续涨与消费级NAND转跌的分化凸显AI需求与消费需求K型分裂",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-12-07"
     }
   ]
 }
