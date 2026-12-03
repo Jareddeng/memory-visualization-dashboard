@@ -39,6 +39,25 @@
       "review_date": "2027-01-02"
     },
     {
+      "id": "2026-12-03-xinyuan-semiconductor-share-reform",
+      "type": "公司公告",
+      "impact": "neutral",
+      "date": "2026-12-03",
+      "title": "昕原半导体完成股改，ReRAM新型存储企业变更为股份公司",
+      "product": "ReRAM,新型存储芯片,存储芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261203191816896800",
+      "summary": "企查查信息显示，近日昕原半导体（上海）有限公司发生工商变更，企业名称变更为昕原半导体（上海）股份有限公司，企业类型变更为股份有限公司（港澳台投资、未上市），法定代表人由\"XIANG ZHANG\"变更为\"黄炎娟\"。公司官网显示，其专注于ReRAM新型存储技术及相关芯片产品的研发。股份制改造通常为IPO上市的前期步骤。",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "transmission_path": "股改完成意味着昕原半导体启动上市进程；若后续IPO落地，将为国产新型存储（ReRAM）赛道增加上市标的，提升ReRAM产业化关注度，但对现有存储芯片上市公司短期业绩与供需格局影响有限。",
+      "confidence": "high",
+      "action": "archive",
+      "review_date": "2026-12-10"
+    },
+    {
       "id": "2026-12-02-micron-ceo-supply-tighter-2028",
       "type": "市场消息",
       "impact": "bullish",

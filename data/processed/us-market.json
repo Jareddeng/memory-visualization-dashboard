@@ -137144,10 +137144,14 @@
         {
           "date": "2026-12-02",
           "value": 4
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4
         }
       ],
       "source": "https://markets.newyorkfed.org/api/rp/results/search.json",
-      "fetchedAt": "2026-12-03T07:40:57.669Z"
+      "fetchedAt": "2026-12-03T14:20:11.659Z"
     }
   }
 }
