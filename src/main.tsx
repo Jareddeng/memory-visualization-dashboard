@@ -1,7 +1,7 @@
 import React from "react";
 import { mergeIntel, intelUrlKey, isArticleUrl } from "./intel-quality.mjs";
 import { createRoot } from "react-dom/client";
-import { Activity, AlertTriangle, Database, RefreshCw, Trash2 } from "lucide-react";
+import { Activity, AlertTriangle, ChevronDown, Database, RefreshCw, Trash2 } from "lucide-react";
 import * as echarts from "echarts/core";
 import { DataZoomComponent, GridComponent, LegendComponent, TitleComponent, TooltipComponent } from "echarts/components";
 import { BarChart, LineChart } from "echarts/charts";
@@ -1215,6 +1215,8 @@ function SectorNav({ activeSector, onNavigate }: { activeSector: SectorKey; onNa
 }
 
 function PageNav({ activeSector, activePage, onNavigate }: { activeSector: SectorKey; activePage: PageKey; onNavigate: (page: PageKey, anchorId?: string, reportTab?: ReportTab) => void }) {
+  const [collapsedPages, setCollapsedPages] = React.useState<Record<string, boolean>>({});
+  const [collapsedGroups, setCollapsedGroups] = React.useState<Record<string, boolean>>({});
   const techPages: PageNavItem[] = [
     { key: "overview", label: "\u6982\u89c8", detail: "\u5173\u952e\u6307\u6807 / \u60c5\u62a5" },
     {
@@ -1308,29 +1310,49 @@ function PageNav({ activeSector, activePage, onNavigate }: { activeSector: Secto
   return (
     <nav className="nav-list" aria-label="\u770b\u677f\u5206\u533a\u5bfc\u822a">
       {pages.map((page) => {
-        const expanded = activePage === page.key && Boolean(page.subItems?.length);
+        const pageId = `nav-${activeSector}-${page.key}`;
+        const hasChildren = Boolean(page.subItems?.length);
+        const expanded = activePage === page.key && hasChildren && !collapsedPages[pageId];
         return (
           <div className={expanded ? "nav-group expanded" : "nav-group"} key={page.key}>
             <button
               className={activePage === page.key ? "nav-item active" : "nav-item"}
-              onClick={() => onNavigate(page.key)}
+              aria-expanded={hasChildren ? expanded : undefined}
+              aria-controls={hasChildren ? pageId : undefined}
+              onClick={() => {
+                if (activePage === page.key && hasChildren) {
+                  setCollapsedPages((current) => ({ ...current, [pageId]: !current[pageId] }));
+                } else {
+                  setCollapsedPages((current) => ({ ...current, [pageId]: false }));
+                  onNavigate(page.key);
+                }
+              }}
               type="button"
             >
               <strong>{page.label}</strong>
               <span>{page.detail}</span>
             </button>
             {expanded ? (
-              <div className="nav-sub-list" aria-label={page.label}>
-                {page.subItems?.map((item) => (
-                  <div className={item.children ? "nav-sub-group" : undefined} key={`${item.anchorId}-${item.reportTab ?? item.label}`}>
-                    <button className="nav-sub-item" onClick={() => onNavigate(page.key, item.anchorId, item.reportTab)} type="button">
-                      {item.label}
+              <div className="nav-sub-list" aria-label={page.label} id={pageId}>
+                {page.subItems?.map((item) => {
+                  const groupId = `${pageId}-${item.anchorId}`;
+                  const groupExpanded = !collapsedGroups[groupId];
+                  return <div className={item.children ? "nav-sub-group" : undefined} key={`${item.anchorId}-${item.reportTab ?? item.label}`}>
+                    <button className={`nav-sub-item${item.children ? " nav-sub-toggle" : ""}`} aria-expanded={item.children ? groupExpanded : undefined} aria-controls={item.children ? groupId : undefined} onClick={() => {
+                      if (item.children) {
+                        setCollapsedGroups((current) => ({ ...current, [groupId]: !current[groupId] }));
+                        if (groupExpanded) return;
+                      }
+                      onNavigate(page.key, item.anchorId, item.reportTab);
+                    }} type="button">
+                      <span>{item.label}</span>
+                      {item.children ? <ChevronDown size={14} aria-hidden="true" className={groupExpanded ? "nav-group-chevron" : "nav-group-chevron collapsed"} /> : null}
                     </button>
-                    {item.children ? <div className="nav-third-list" aria-label={item.label}>
+                    {item.children ? <div className="nav-third-list" aria-label={item.label} id={groupId} hidden={!groupExpanded}>
                       {item.children.map((child) => <button className="nav-sub-item" key={child.anchorId} onClick={() => onNavigate(page.key, child.anchorId, child.reportTab)} type="button">{child.label}</button>)}
                     </div> : null}
-                  </div>
-                ))}
+                  </div>;
+                })}
               </div>
             ) : null}
           </div>

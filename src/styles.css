@@ -292,6 +292,25 @@ select {
   padding-left: 6px;
 }
 
+.nav-third-list[hidden] {
+  display: none;
+}
+
+.nav-sub-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.nav-group-chevron {
+  flex-shrink: 0;
+}
+
+.nav-group-chevron.collapsed {
+  transform: rotate(-90deg);
+}
+
 .source-status {
   display: grid;
   grid-template-columns: 10px 1fr;
