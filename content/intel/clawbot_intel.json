@@ -17600,6 +17600,44 @@
       "confidence": "high",
       "action": "archive",
       "review_date": "2026-12-08"
+    },
+    {
+      "id": "2026-12-02-trendforce-q3-nand-revenue",
+      "date": "2026-12-02",
+      "type": "产品数据",
+      "impact": "bullish",
+      "importance": "B",
+      "reaction_type": "archive",
+      "pricing_status": "priced",
+      "horizon": "1q",
+      "title": "TrendForce：Q3全球前五大NAND厂商合计营收季增25.2%至862.5亿美元，AI需求成核心引擎",
+      "product": "NAND,Enterprise SSD,QLC SSD,TLC",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261202173323644800",
+      "summary": "根据TrendForce集邦咨询最新存储器产业研究，2026年第三季度全球已上市NAND Flash厂商中，前五大厂商合计营收逾862.5亿美元，季增幅达25.2%。成长动能主要来自AI推理架构演进与Agentic AI应用普及，带动KV Cache与检索数据库对高速TLC及大容量QLC Enterprise SSD的刚性需求，AI服务器稳健需求抵消消费性应用下滑影响。",
+      "transmission_path": "AI推理与Agentic AI应用普及→KV Cache与向量检索拉动企业级SSD刚性需求→NAND原厂营收与产能利用率提升→企业级合约价韧性增强，缓解NAND整体转跌压力",
+      "confidence": "high",
+      "action": "archive",
+      "review_date": "2027-01-01"
+    },
+    {
+      "id": "2026-12-02-tesla-intel-foundry-talks",
+      "date": "2026-12-02",
+      "type": "市场消息",
+      "impact": "neutral",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "unpriced",
+      "horizon": "longer",
+      "title": "马斯克Terafab项目因设备交付推迟延期，特斯拉与英特尔洽谈AI芯片代工",
+      "product": "存储芯片,AI芯片,晶圆代工",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261202221246437800",
+      "summary": "据The Information报道，马斯克旗下SpaceX与特斯拉正推进芯片制造合资项目Terafab，两家公司员工已共同参与项目规划。该项目旨在为特斯拉自动驾驶汽车、人形机器人Optimus以及SpaceX轨道数据中心生产自研处理器和存储芯片，原计划2027年年中启动芯片生产、2028年第三季度大规模量产，但因关键制造设备交付推迟目前面临延期。为降低风险，特斯拉近期还与英特尔讨论利用其晶圆厂生产AI芯片，双方尚未宣布达成任何协议，相关讨论仍处于初步阶段。",
+      "transmission_path": "Terafab延期削弱远期自建存储/处理器产能预期→特斯拉转向与Intel洽谈代工→若落地将提振Intel Foundry产能利用率与先进制程订单→马斯克系自研存储芯片供给时间表后移，远期供需格局存变数",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2027-01-01"
     }
   ]
 }
