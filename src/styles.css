@@ -1546,6 +1546,7 @@ h2 {
 .us-market-chart-panel {
   container-type: inline-size;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: start;
 }
 
