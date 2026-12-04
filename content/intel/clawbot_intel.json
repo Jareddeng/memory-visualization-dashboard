@@ -17885,6 +17885,44 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-03-ddr5-price-record-high-10-months",
+      "date": "2026-12-03",
+      "type": "产品数据",
+      "impact": "bullish",
+      "importance": "B",
+      "reaction_type": "instant",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "title": "日经：DRAM价格较2025年底接近翻倍，DDR5连续10个月创新高",
+      "product": "DRAM,DDR5",
+      "source": "日本经济新闻",
+      "url": "https://www.163.com/dy/article/LD8L0QCI0511D6RL.html",
+      "summary": "日本经济新闻12月3日报道，受AI数据中心需求持续强劲推动，DRAM价格较2025年底已接近翻倍；10月DDR5大宗交易价格约52美元/颗，环比上涨4%，连续第10个月刷新历史最高纪录；第四季度DRAM合约价环比涨幅预计超过10%，供不应求格局延续。",
+      "transmission_path": "DDR5价格连创新高、合约价Q4环比再涨超10%→原厂ASP与营收预期继续上修→存储板块盈利预期强化、估值获业绩支撑",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-03-terafab-asml-euv-order",
+      "date": "2026-12-03",
+      "type": "产业链跟踪",
+      "impact": "neutral",
+      "importance": "B",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "longer",
+      "title": "马斯克Terafab拟向ASML采购约400亿美元EUV光刻机，规划2032年达月产100万片",
+      "product": "半导体设备,EUV,存储芯片",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/083.htm",
+      "summary": "据Wccftech及The Information报道，特斯拉与SpaceX合资芯片项目Terafab正考虑向ASML采购价值约400亿美元的EUV光刻机，到2030年预计需要多达100台；日经报道称Terafab已通知半导体设备供应商，计划到2032年实现每月100万片晶圆产能，其中存储芯片70万片、逻辑芯片30万片。ASML几乎未将该潜在订单纳入内部业绩预测，原定2026年底交付Terafab的首台EUV已推迟至2027年初。",
+      "transmission_path": "Terafab巨型晶圆厂若落地→2030年代存储月产能或增70万片→远期存储供给格局面临重塑（长期压制价格）；短期设备采购预期利好ASML及半导体设备链",
+      "confidence": "medium",
+      "action": "deep_tracking",
+      "review_date": "2027-01-02"
     }
   ]
 }
