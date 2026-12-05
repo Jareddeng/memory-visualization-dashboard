@@ -18037,6 +18037,44 @@
       "confidence": "medium",
       "action": "watch",
       "review_date": "2027-01-03"
+    },
+    {
+      "id": "2026-12-04-sandisk-ceo-nand-spot",
+      "date": "2026-12-04",
+      "type": "市场消息",
+      "impact": "bearish",
+      "importance": "B",
+      "reaction_type": "instant",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "title": "闪迪CEO回应NAND现货跌价，预计数据中心需求占比将升至六成",
+      "product": "NAND,SSD",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261204110930903800",
+      "summary": "闪迪CEO就NAND现货价格下跌回应称，预计数据中心需求占公司收入的比重将升至六成。此前渠道与OEM固态硬盘报价已同步走弱，部分SATA型号领跌，显示NAND消费端现货进入调整阶段。",
+      "transmission_path": "NAND现货价走弱→原厂加速向企业级/数据中心SSD倾斜→消费级NAND供给相对宽松→NAND价格周期见顶信号增强",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-03-tesla-ai45-chip-canceled",
+      "date": "2026-12-03",
+      "type": "重大事件",
+      "impact": "bullish",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "title": "特斯拉取消AI4.5车载芯片项目，研发遭遇内存带宽瓶颈",
+      "product": "DRAM,内存",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261203083825394800",
+      "summary": "据The Information报道，特斯拉已取消原计划用于支持完全自动驾驶的下一代AI4.5芯片项目，原因是研发过程中遇到内存带宽问题。约10天前马斯克曾发文称，因内存价格高企，特斯拉已将该芯片的计划内存容量从32GB削减至24GB。取消后特斯拉或继续沿用现有AI4芯片，AI5、AI6芯片需评估调整后才可能用于汽车。",
+      "transmission_path": "内存价格高企且带宽供给受限→下游车载AI芯片设计被迫降级甚至取消→终端产品内存配置缩水→存储供需紧张向终端产品传导的典型案例",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-12-10"
     }
   ]
 }
