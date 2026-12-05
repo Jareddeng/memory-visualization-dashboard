@@ -1,0 +1,21 @@
+[
+  {
+    "id": "2026-12-04-cxmt-server-dram-global",
+    "date": "2026-12-04",
+    "type": "产业链跟踪",
+    "impact": "neutral",
+    "importance": "B",
+    "reaction_type": "undervalued",
+    "pricing_status": "partial",
+    "horizon": "1q",
+    "title": "CXMT宣布服务器DRAM走向全球",
+    "product": "DRAM,DDR5,服务器内存",
+    "source": "DIGITIMES",
+    "url": "https://www.digitimes.com/news/a20261203PD208/cxmt-dram-2027-demand-2026.html",
+    "summary": "在DIGITIMES主办的Tech Forum 2027上，CXMT方面表示AI需求已令DRAM供应持续收紧，公司正继续扩产；服务器内存需求增速仍显著高于DRAM供给增速，为CXMT等厂商扩大份额提供空间。CXMT计划借服务器DRAM产品进军全球市场，直面三星、SK Hynix等原厂竞争。",
+    "transmission_path": "服务器DRAM供不应求→CXMT产能扩张并将服务器DRAM推向海外→中长期增加市场供给、对三星/SK Hynix长期份额与定价构成压力→短期不改紧缺格局",
+    "confidence": "medium",
+    "action": "watch",
+    "review_date": "2027-01-03"
+  }
+]
