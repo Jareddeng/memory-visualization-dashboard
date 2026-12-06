@@ -18246,6 +18246,25 @@
       "confidence": "medium",
       "action": "archive",
       "review_date": "2027-01-03"
+    },
+    {
+      "id": "2026-12-05-sk-hynix-japan-ai-rd-center",
+      "date": "2026-12-05",
+      "type": "公司公告",
+      "impact": "neutral",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "longer",
+      "title": "SK海力士将在日本新设AI研发中心",
+      "product": "HBM,DRAM,半导体",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261205135421884800",
+      "summary": "据日经新闻报道，SK海力士宣布将在日本新设与人工智能（AI）相关的研发中心，具体时间安排及规模等细节尚未披露。",
+      "transmission_path": "SK海力士在日本布局AI研发 → 就近对接日本半导体材料、设备与先进封装产业生态 → 强化HBM及下一代存储技术研发布局 → 短期无直接财务影响，长期支撑技术领先地位",
+      "confidence": "medium",
+      "action": "archive",
+      "review_date": "2027-01-04"
     }
   ]
 }
