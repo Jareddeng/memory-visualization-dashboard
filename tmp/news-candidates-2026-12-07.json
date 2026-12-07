@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "id": "2026-12-07-samsung-sk-hynix-substrate-price-hike",
+    "date": "2026-12-07",
+    "type": "产业链跟踪",
+    "impact": "bullish",
+    "importance": "B",
+    "reaction_type": "sentiment",
+    "pricing_status": "partial",
+    "horizon": "1w",
+    "title": "三星、SK海力士再次上调通用DRAM基板采购价约15%",
+    "product": "DRAM,DDR5",
+    "source": "金十数据",
+    "url": "https://flash.jin10.com/detail/20261207095549887800",
+    "summary": "三星电子已与主要存储基板供应商达成协议，将PC和服务器用DDR5封装基板采购价格上调约15%，继上半年平均涨价10%-15%后下半年再次提价，此次涨幅较上半年略有扩大。SK海力士也正与基板厂商协商进一步涨价幅度。基板厂商表示，过去所谓价格谈判多数时候是要求降价，此次因供应极度紧张厂商得以提价，情况罕见。",
+    "transmission_path": "DRAM封装基板是内存核心材料，基板涨价反映原厂扩产需求旺盛与供应链持续紧张 → 基板厂商营收利润改善 → 原厂封装成本上升推高DRAM综合成本 → 终端DRAM合约价获成本支撑维持高位",
+    "confidence": "high",
+    "action": "watch",
+    "review_date": "2026-12-14"
+  },
+  {
+    "id": "2026-12-06-nomura-sk-hynix-hbm-premium",
+    "date": "2026-12-06",
+    "type": "行业分析",
+    "impact": "bullish",
+    "importance": "B",
+    "reaction_type": "sentiment",
+    "pricing_status": "partial",
+    "horizon": "1q",
+    "title": "野村：SK海力士HBM均价2026年Q4起超过普通DRAM",
+    "product": "HBM,DRAM",
+    "source": "金十数据",
+    "url": "https://flash.jin10.com/detail/20261206205920711800",
+    "summary": "野村估计SK海力士HBM平均售价将从2026年Q4的每GB 14.1美元升至2027年Q1的19.0美元，在野村模型中超过同期普通DRAM的每GB 17.9→18.6美元。到2027年Q4，野村预计HBM均价达每GB 21.9美元，普通DRAM为19.5美元。野村预计普通DRAM价格将在2027年上半年温和上涨，接近长期协议价格上限时趋稳。野村指出已披露的定价条款对下行保护可见度有限。",
+    "transmission_path": "HBM均价超过普通DRAM → 验证HBM高溢价可持续性 → 三大原厂持续将产能向HBM倾斜 → 通用DRAM供给受限支撑价格 → 存储原厂营收结构优化、盈利能力提升",
+    "confidence": "high",
+    "action": "watch",
+    "review_date": "2027-01-05"
+  }
+]

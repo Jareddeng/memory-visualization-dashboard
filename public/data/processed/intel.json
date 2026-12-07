@@ -1,6 +1,25 @@
 {
   "records": [
     {
+      "id": "2026-12-07-samsung-sk-hynix-substrate-price-hike",
+      "type": "产业链跟踪",
+      "impact": "bullish",
+      "date": "2026-12-07",
+      "title": "三星、SK海力士再次上调通用DRAM基板采购价约15%",
+      "product": "DRAM,DDR5",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261207095549887800",
+      "summary": "三星电子已与主要存储基板供应商达成协议，将PC和服务器用DDR5封装基板采购价格上调约15%，继上半年平均涨价10%-15%后下半年再次提价，此次涨幅较上半年略有扩大。SK海力士也正与基板厂商协商进一步涨价幅度。基板厂商表示，过去所谓价格谈判多数时候是要求降价，此次因供应极度紧张厂商得以提价，情况罕见。",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1w",
+      "transmission_path": "DRAM封装基板是内存核心材料，基板涨价反映原厂扩产需求旺盛与供应链持续紧张 → 基板厂商营收利润改善 → 原厂封装成本上升推高DRAM综合成本 → 终端DRAM合约价获成本支撑维持高位",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-12-14"
+    },
+    {
       "id": "2026-12-06-nomura-hbm-asp-overtake-dram",
       "type": "行业分析",
       "impact": "bullish",
