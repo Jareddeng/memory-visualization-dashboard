@@ -58,6 +58,25 @@
       "review_date": "2026-12-14"
     },
     {
+      "id": "2026-12-07-enterprise-ssd-revenue-surge",
+      "type": "产品数据",
+      "impact": "bullish",
+      "date": "2026-12-07",
+      "title": "集邦：Q3全球前五大Enterprise SSD品牌营收556.9亿美元，季增48.2%",
+      "product": "SSD,Enterprise SSD,NAND",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261207161653799800",
+      "summary": "TrendForce集邦咨询数据：2026年第三季北美市场AI Agent服务扩大带动Enterprise SSD需求，叠加部分市场积极拉高库存、合约价季增近20%，全球前五大Enterprise SSD品牌合计营收达556.9亿美元，季增48.2%。集邦预期第四季AI Agent服务持续支撑需求，但部分市场受GPU供应不足及国际形势变化影响需求大幅下滑，Enterprise SSD出货动能与价格走势受压，产业营收增长幅度将明显收敛。",
+      "importance": "B",
+      "reaction_type": "instant",
+      "pricing_status": "priced",
+      "horizon": "1q",
+      "transmission_path": "Enterprise SSD营收季增48%验证AI服务器存储需求强劲→NAND原厂企业级产品出货与营收获支撑→但Q4 GPU供应不足或抑制后续出货动能，增速收敛",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-06"
+    },
+    {
       "id": "2026-12-06-nomura-hbm-asp-overtake-dram",
       "type": "行业分析",
       "impact": "bullish",
@@ -94,6 +113,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2026-12-13"
+    },
+    {
+      "id": "2026-12-06-micron-exits-mobile-nand",
+      "type": "公司公告",
+      "impact": "neutral",
+      "date": "2026-12-06",
+      "title": "美光CEO：已基本退出移动端NAND市场",
+      "product": "NAND",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-pretty-much-mobile-nand-130525592.html",
+      "summary": "美光CEO Sanjay Mehrotra表示，美光已基本退出移动端NAND（mobile NAND）业务，这对Sandisk构成利好。美光继续将资源集中于AI数据中心等高毛利企业级存储产品。消息发布当日Sandisk跌4.77%、美光跌3.90%、SK海力士跌3.00%。",
+      "importance": "B",
+      "reaction_type": "instant",
+      "pricing_status": "priced",
+      "horizon": "1q",
+      "transmission_path": "美光退出移动端NAND→移动NAND市场份额向Sandisk等竞争对手集中→消费级NAND供给格局重塑，原厂进一步向企业级/AI存储倾斜",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-05"
     },
     {
       "id": "2026-12-05-nvidia-delays-sec-filing",
