@@ -18455,6 +18455,25 @@
       "confidence": "medium",
       "action": "watch",
       "review_date": "2027-01-06"
+    },
+    {
+      "id": "2026-12-07-sk-hynix-solidigm-nyc-fab-scrap",
+      "date": "2026-12-07",
+      "type": "重大事件",
+      "impact": "neutral",
+      "importance": "A",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "SK海力士子公司Solidigm放弃450亿美元纽约NAND晶圆厂计划",
+      "product": "NAND",
+      "source": "The Elec",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=16218",
+      "summary": "SK海力士旗下NAND子公司Solidigm正式取消在纽约州Marcy Nanocenter建设两座NAND晶圆厂的计划，原计划总投资约450亿美元，长期可扩至1000亿美元。取消原因包括：美国商务部未批准向Solidigm大连工厂出口美国制造设备的许可，导致原计划通过大连扩产现金流支持纽约建设的资金链断裂；同时NAND市场走弱，消费级NAND现货价自2026年国庆假期以来累计下跌超30%。纽约州州长办公室确认已收到Solidigm终止租赁选择权协议的通知。SK海力士表示未完全放弃美国投资，正考虑多种方案增强Solidigm竞争力。释放的资本已转向HBM先进封装——2026年8月SK海力士已在印第安纳州West Lafayette启动37.8亿美元先进封装厂建设，获至多4.5亿美元CHIPS Act直接补贴，预计2028年完工、2029年下半年量产HBM。",
+      "transmission_path": "Solidigm取消纽约NAND晶圆厂→全球NAND新增产能预期下调→中长期NAND供给增速放缓，利好NAND价格触底回升→但短期反映NAND终端需求疲软（消费级现货跌超30%）→SK海力士资本配置从NAND前端制造转向HBM先进封装→HBM封装产能扩张利好上游封装设备/材料供应商→大连工厂设备升级受阻或影响Solidigm企业级SSD竞争力",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2027-01-06"
     }
   ]
 }
