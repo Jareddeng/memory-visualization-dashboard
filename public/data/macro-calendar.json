@@ -1,5 +1,6 @@
 {
   "series": [
+    {"year":2026,"key":"cn-trade","region":"CN","label":"中国进出口贸易","source":"https://www.xinhuanet.com/fortune/20261208/e648124a10d54d698d81c5c983b96df5/c.html","days":["12-08"],"periodRule":"previous-month"},
     {"year":2026,"key":"us-jobs","region":"US","label":"非农就业","source":"https://www.bls.gov/schedule/2026/home.htm","days":["01-09","02-11","03-06","04-03","05-08","06-05","07-02","08-07","09-04","10-02","11-06","12-04"],"periodRule":"previous-month"},
     {"year":2026,"key":"us-cpi","region":"US","label":"美国 CPI","source":"https://www.bls.gov/schedule/2026/home.htm","days":["01-13","02-13","03-11","04-10","05-12","06-10","07-14","08-12","09-11","10-14","11-10","12-10"],"periodRule":"previous-month"},
     {"year":2026,"key":"us-pce","region":"US","label":"美国 PCE","source":"https://www.bea.gov/news/2026/personal-income-and-outlays-december-2025","days":["02-20","03-13","04-09","04-30","05-28","06-25","07-30","08-26","09-30","10-29","11-25","12-23"],"periodRule":"previous-month","periods":{"02-20":"2025 年 12 月","03-13":"2026 年 1 月","04-09":"2026 年 2 月"}},

@@ -87,7 +87,7 @@ function releaseTitle(series: Series, period?: string) {
 }
 const shortLabel: Record<string, string> = {
   "us-jobs": "非农", "us-cpi": "CPI", "us-pce": "PCE", "us-fed": "议息",
-  "cn-prices": "CPI/PPI", "cn-pmi": "PMI", "cn-activity": "经济", "cn-credit": "社融",
+  "cn-prices": "CPI/PPI", "cn-pmi": "PMI", "cn-activity": "经济", "cn-credit": "社融", "cn-trade": "进出口",
 };
 
 function commentaryByEvent(data: MacroCalendarData) {
