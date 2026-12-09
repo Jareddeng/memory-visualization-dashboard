@@ -18569,6 +18569,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2027-01-07"
+    },
+    {
+      "id": "2026-12-08-samsung-sk-hynix-fab-equipment-acceleration",
+      "date": "2026-12-08",
+      "type": "产业链跟踪",
+      "impact": "neutral",
+      "importance": "B",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "三星、SK Hynix加速晶圆厂设备订单：P5设备搬入或提前2个月，龙仁Y1订单提速",
+      "product": "DRAM,NAND,HBM,半导体设备",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html",
+      "summary": "DIGITIMES 12月8日报道，三星电子正考虑将平泽P5晶圆厂关键设备搬入时间提前约2个月，iNews24称讨论窗口为2027年5-6月（原计划7-8月），但尚未最终确定。SK海力士正在加速首座龙仁晶圆厂（Y1）的设备订单，部分核心工艺设备订单已于2026年10月启动并在12月提速，设备搬入预计从2027年一季度开始。设备供应商ISTE于12月1日披露与SK海力士签订价值62.1亿韩元（不含增值税）的FOUP清洗设备合同，服务龙仁Y1等产线，交付期2027年2月至10月。SK海力士已将Y1首个洁净室开放时间目标从5月提前至2027年2月，首次晶圆量产目标为2027年四季度。三星P5-1设备提前搬入的讨论此前于9月已有韩媒报道，本次为新一轮关注度提升。",
+      "transmission_path": "存储原厂加速新厂设备订单→半导体设备供应商订单能见度和营收预期上修→2027-2028年新产能投放节奏可能提前→中长期存储供给增加，供需紧张格局或边际缓解→存储合约价涨幅可能逐步收敛",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-07"
     }
   ]
 }
