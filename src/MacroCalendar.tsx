@@ -1,6 +1,7 @@
 /// <reference types="vite/client" />
 import React from "react";
 import { ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
+import { splitCommentaryLead } from "./commentary-format.mjs";
 
 type Region = "CN" | "US";
 type Series = {
@@ -40,9 +41,8 @@ const https = (url?: string) => url?.startsWith("https://") ? url : undefined;
 const topicNumber = new Intl.NumberFormat("zh-CN-u-nu-hanidec", { useGrouping: false });
 
 function boldLeadSentence(text: string) {
-  const sentenceEnd = text.search(/[。！？!?]|\.(?=\s|$)/);
-  const leadLength = sentenceEnd < 0 ? text.length : sentenceEnd + 1;
-  return <><strong>{text.slice(0, leadLength)}</strong>{text.slice(leadLength)}</>;
+  const { lead, rest } = splitCommentaryLead(text);
+  return <><strong>{lead}</strong>{rest}</>;
 }
 
 function CommentaryCard({ entry }: { entry: DetailedCommentary }) {

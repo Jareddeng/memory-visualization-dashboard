@@ -969,17 +969,26 @@ function App() {
     return () => window.clearTimeout(timer);
   }, [activeSector, activePage, pendingAnchor, pending.length]);
 
+  const { allIntelRecords, remoteIntelRecords, localOnlyIntelRecords } = React.useMemo(() => {
+    const deleted = new Set(deletedRemoteIntelIds);
+    const remoteIds = new Set(data.intel.map((record) => record.id));
+    const records = mergeIntel(
+      data.intel.filter((record) => !deleted.has(record.id)),
+      intelRecords.filter((record) => !deleted.has(record.id)),
+    );
+    return {
+      allIntelRecords: records,
+      remoteIntelRecords: records.filter((record) => remoteIds.has(record.id)),
+      localOnlyIntelRecords: records.filter((record) => !remoteIds.has(record.id)),
+    };
+  }, [data.intel, intelRecords, deletedRemoteIntelIds]);
+
   if (loading) {
     return <main className="shell"><section className="state-panel" role="status" aria-busy="true"><RefreshCw className="spin" aria-hidden="true" /><h1>正在加载多资产研究中枢</h1></section></main>;
   }
 
   const latestReport = data.reports[0];
   const selectedReport = data.reports.find((report) => report.slug === selectedReportSlug) ?? latestReport;
-  const deletedRemoteIntelSet = new Set(deletedRemoteIntelIds);
-  const visibleBaseRemoteIntelRecords = data.intel.filter((record) => !deletedRemoteIntelSet.has(record.id));
-  const allIntelRecords = mergeIntel(visibleBaseRemoteIntelRecords, intelRecords.filter(record => !deletedRemoteIntelSet.has(record.id)));
-  const remoteIntelRecords = allIntelRecords.filter(record => data.intel.some(remote => remote.id === record.id));
-  const localOnlyIntelRecords = allIntelRecords.filter(record => !data.intel.some(remote => remote.id === record.id));
   const handleDeleteIntel = (id: string) => {
     setIntelRecords((current) => current.filter((record) => record.id !== id));
     if (data.intel.some((record) => record.id === id)) {

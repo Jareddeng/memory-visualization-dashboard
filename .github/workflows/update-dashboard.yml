@@ -48,6 +48,9 @@ jobs:
       - name: Validate macro commentary
         run: node scripts/validate-macro-commentary.mjs
 
+      - name: Test commentary lead formatting
+        run: node --test scripts/commentary-format.test.mjs
+
       - name: Build
         run: npm run build
 
