@@ -18683,6 +18683,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2026-12-16"
+    },
+    {
+      "id": "2026-12-08-itc-337-dram-nand-equipment",
+      "date": "2026-12-08",
+      "type": "政策事件",
+      "impact": "bearish",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "title": "美国ITC对DRAM设备、NAND闪存设备及其下游产品启动337调查，Kingston、Lenovo等列为被告",
+      "product": "DRAM,NAND,SSD",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261210104622584800",
+      "summary": "美国国际贸易委员会（ITC）正式对特定DRAM设备、NAND闪存设备及其下游产品和组件启动337调查，Kingston（金士顿）、Lenovo（联想）等被列为被告。这是继今年6月对KIOXIA/SK Hynix（337-TA-1506）和9月对Micron/Lenovo/HPE/Supermicro（337-TA-1523，Netlist投诉）之后的又一起存储专利337调查。",
+      "transmission_path": "ITC 337调查立案→行政法官审查专利侵权指控→若裁定侵权，被告DRAM/NAND设备及相关下游产品可能被有限排除令禁止进口美国→Kingston/Lenovo等下游存储产品供应面临扰动→加剧存储产业链专利诉讼不确定性，压制板块风险偏好",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-12-15"
     }
   ]
 }
