@@ -1521,14 +1521,13 @@ function makeLiquidityOption(chart: LiquidityChartDefinition, data: LiquidityCha
           data: [
             [{ name: "稀缺", yAxis: ratioMin, itemStyle: { color: "rgba(106, 143, 187, 0.16)" } }, { yAxis: 10 }],
             [{ name: "充足", yAxis: 10, itemStyle: { color: "rgba(81, 159, 121, 0.14)" } }, { yAxis: 12 }],
-            [{ name: "门槛过渡", yAxis: 12, itemStyle: { color: "rgba(208, 176, 84, 0.08)" } }, { yAxis: 13 }],
-            [{ name: "充裕", yAxis: 13, itemStyle: { color: "rgba(227, 186, 72, 0.16)" } }, { yAxis: ratioMax }],
+            [{ name: "冗余", yAxis: 12, itemStyle: { color: "rgba(227, 186, 72, 0.16)" } }, { yAxis: ratioMax }],
           ],
         },
         markLine: {
           silent: true, symbol: "none", label: { show: false },
           lineStyle: { type: "dashed", width: 1, color: "#9daab3" },
-          data: [{ yAxis: 10 }, { yAxis: 12 }, { yAxis: 13 }],
+          data: [{ yAxis: 10 }, { yAxis: 12 }],
         },
       } : {}),
       tooltip: { valueFormatter: (value: unknown) => typeof value === "number" ? `${value.toLocaleString("zh-CN", { maximumFractionDigits: 3 })} ${series.axis ? chart.rightUnit : chart.unit}` : "—" },
@@ -1555,7 +1554,7 @@ function UsLiquidityMonitor({ data, error }: JsonResult<UsMarketPayload>) {
             {chartData?.points.length ? <Chart option={makeLiquidityOption(chart, chartData)} observeSize /> : <p className="a-share-source-note">{error || data ? "暂无有效数据" : "正在加载"}</p>}
             {chartData?.missingSeries?.length ? <p className="a-share-source-note">暂缺：{chartData.missingSeries.join("、")}</p> : null}
             {chart.id === "corridor" ? <p className="liquidity-source">Wind · SRF：<a href="https://www.newyorkfed.org/markets/desk-operations/repo" target="_blank" rel="noreferrer">纽约联储</a></p> : null}
-            {chart.id === "reserves" ? <p className="liquidity-source">分档参考所提供研报：稀缺 &lt;10%，充足 10%–12%，充裕门槛约 12%–13%（过渡区）。为经验区间，非监管标准。</p> : null}
+            {chart.id === "reserves" ? <p className="liquidity-source">参考分档：稀缺 &lt;10%，充足 10%–&lt;12%，冗余 ≥12%。为经验区间，非监管标准。</p> : null}
           </article>;
         })}
       </div>
