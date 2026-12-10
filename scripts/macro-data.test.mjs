@@ -1,9 +1,16 @@
 import assert from "node:assert/strict";
 import path from "node:path";
 import test from "node:test";
-import { loadMacroData } from "./macro-data.mjs";
+import { clearTrailingYieldPlaceholders, loadMacroData } from "./macro-data.mjs";
 
 const { charts } = loadMacroData(path.join(process.cwd(), "edb_data"));
+
+test("trailing yield zero placeholders stay missing without replacing them with prior yields", () => {
+  const points = [0, 4.78, 0, null].map((value, index) => ({ date: `2026-12-0${index + 1}`, value }));
+  assert.deepEqual(clearTrailingYieldPlaceholders(points).map(({ value }) => value), [0, 4.78, null, null]);
+  assert.equal(points[2].value, 0);
+  assert.deepEqual(clearTrailingYieldPlaceholders([]), []);
+});
 
 test("macro charts follow the dashboard review order", () => {
   assert.deepEqual(charts.map((chart) => chart.id), [

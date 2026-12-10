@@ -200,6 +200,15 @@ function readSeasonalChart(directory, config) {
   };
 }
 
+export function clearTrailingYieldPlaceholders(points) {
+  const result = points.map((point) => ({ ...point }));
+  for (let index = result.length - 1; index >= 0; index -= 1) {
+    if (result[index].value !== 0 && result[index].value !== null) break;
+    result[index].value = null;
+  }
+  return result;
+}
+
 function readBondYields(directory) {
   const file = "宏观-国债利差_2年期美债收益率领先美联储基准利率.xlsx";
   const sheet = workbookSheet(directory, file, "美国_国债收益率_2年", "宏观-国债利差_2年期美债收益率领先美联储基准利率");
@@ -226,7 +235,7 @@ function readBondYields(directory) {
     id: "us-bond-yields", title: "2年期美债收益率与联邦基金目标利率", kind: "line", unit: "%",
     sourceFile: sourceFile(directory, file), latestDate: rows.at(-1)?.date ?? null,
     series: [
-      { name: "2年期美债收益率", points: yieldPoints },
+      { name: "2年期美债收益率", points: clearTrailingYieldPlaceholders(yieldPoints) },
       { name: "联邦基金目标利率上限", points: ratePoints },
     ],
   };
