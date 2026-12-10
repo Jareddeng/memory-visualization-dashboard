@@ -3,14 +3,14 @@ import { mergeIntel, intelUrlKey, isArticleUrl } from "./intel-quality.mjs";
 import { createRoot } from "react-dom/client";
 import { Activity, AlertTriangle, ChevronDown, Database, RefreshCw, Trash2 } from "lucide-react";
 import * as echarts from "echarts/core";
-import { DataZoomComponent, GridComponent, LegendComponent, TitleComponent, TooltipComponent } from "echarts/components";
+import { DataZoomComponent, GridComponent, LegendComponent, MarkAreaComponent, MarkLineComponent, TitleComponent, TooltipComponent } from "echarts/components";
 import { BarChart, LineChart } from "echarts/charts";
 import { CanvasRenderer } from "echarts/renderers";
 import "./styles.css";
 import { MacroCalendar, macroCommentarySearchEntries, type MacroCalendarData } from "./MacroCalendar";
 import { liquidityGroups, type LiquidityChartDefinition } from "./us-liquidity-config.mjs";
 
-echarts.use([DataZoomComponent, GridComponent, LegendComponent, TitleComponent, TooltipComponent, BarChart, LineChart, CanvasRenderer]);
+echarts.use([DataZoomComponent, GridComponent, LegendComponent, MarkAreaComponent, MarkLineComponent, TitleComponent, TooltipComponent, BarChart, LineChart, CanvasRenderer]);
 
 type PricePoint = {
   date: string;
@@ -1493,6 +1493,10 @@ function makeUsMarketOption(chart: typeof usMarketCharts[number], points: UsMark
 
 function makeLiquidityOption(chart: LiquidityChartDefinition, data: LiquidityChartData): echarts.EChartsCoreOption {
   const palette = ["#247aaf", "#c75a38", "#168578", "#a77818", "#7b5e9e"];
+  const reserveRatio = chart.id === "reserves";
+  const ratioValues = reserveRatio ? data.points.map(({ values }) => values[1]).filter((value): value is number => typeof value === "number" && Number.isFinite(value)) : [];
+  const ratioMin = Math.min(8, Math.floor(Math.min(...ratioValues)));
+  const ratioMax = Math.max(15, Math.ceil(Math.max(...ratioValues)) + 1);
   return {
     color: palette,
     grid: { left: 66, right: chart.rightUnit ? 66 : 24, top: 38, bottom: 106 },
@@ -1500,16 +1504,33 @@ function makeLiquidityOption(chart: LiquidityChartDefinition, data: LiquidityCha
     legend: { bottom: 0, left: 4, right: 4, type: "plain", itemWidth: 16, itemHeight: 9, textStyle: { fontSize: 11 } },
     xAxis: { type: "category", boundaryGap: false, data: data.points.map(({ date }) => chart.monthly ? date.slice(0, 7) : date), axisLabel: { hideOverlap: true, color: "#607086" } },
     yAxis: [
-      { type: "value", name: chart.unit, scale: true, axisLabel: { color: "#607086" }, nameTextStyle: { color: "#607086" }, splitLine: { lineStyle: { color: "#e3e8ee" } } },
+      { type: "value", name: chart.unit, scale: true, ...(reserveRatio ? { min: ratioMin, max: ratioMax, interval: ratioMax - ratioMin <= 10 ? 1 : undefined } : {}), axisLabel: { color: "#607086", ...(reserveRatio ? { formatter: "{value}%" } : {}) }, nameTextStyle: { color: "#607086" }, splitLine: { lineStyle: { color: "#e3e8ee" } } },
       ...(chart.rightUnit ? [{ type: "value", name: chart.rightUnit, position: "right", scale: true, axisLabel: { color: "#607086", formatter: "{value}%" }, splitLine: { show: false } }] : []),
     ],
     dataZoom: [{ type: "slider", bottom: 50, height: 18, start: 0, end: 100 }, { type: "inside" }],
-    series: chart.series.map((series, index) => ({
+    series: chart.series.map((series, index) => ({ series, index })).filter(({ series }) => !series.hidden).map(({ series, index }) => ({
       type: "line", name: series.name,
       yAxisIndex: series.axis ?? 0, showSymbol: false, connectNulls: false, sampling: "none",
       step: chart.id === "corridor" && ["rrp-rate", "iorb", "srf"].includes(series.key) ? "end" : undefined,
       lineStyle: { width: 1.8, type: series.axis ? "dashed" : "solid" },
       data: data.points.map((point) => point.values[index]),
+      ...(reserveRatio ? {
+        markArea: {
+          silent: true,
+          label: { position: "insideTopLeft", color: "#52616b", fontSize: 11 },
+          data: [
+            [{ name: "稀缺", yAxis: ratioMin, itemStyle: { color: "rgba(106, 143, 187, 0.16)" } }, { yAxis: 10 }],
+            [{ name: "充足", yAxis: 10, itemStyle: { color: "rgba(81, 159, 121, 0.14)" } }, { yAxis: 12 }],
+            [{ name: "门槛过渡", yAxis: 12, itemStyle: { color: "rgba(208, 176, 84, 0.08)" } }, { yAxis: 13 }],
+            [{ name: "充裕", yAxis: 13, itemStyle: { color: "rgba(227, 186, 72, 0.16)" } }, { yAxis: ratioMax }],
+          ],
+        },
+        markLine: {
+          silent: true, symbol: "none", label: { show: false },
+          lineStyle: { type: "dashed", width: 1, color: "#9daab3" },
+          data: [{ yAxis: 10 }, { yAxis: 12 }, { yAxis: 13 }],
+        },
+      } : {}),
       tooltip: { valueFormatter: (value: unknown) => typeof value === "number" ? `${value.toLocaleString("zh-CN", { maximumFractionDigits: 3 })} ${series.axis ? chart.rightUnit : chart.unit}` : "—" },
     })),
   };
@@ -1534,6 +1555,7 @@ function UsLiquidityMonitor({ data, error }: JsonResult<UsMarketPayload>) {
             {chartData?.points.length ? <Chart option={makeLiquidityOption(chart, chartData)} observeSize /> : <p className="a-share-source-note">{error || data ? "暂无有效数据" : "正在加载"}</p>}
             {chartData?.missingSeries?.length ? <p className="a-share-source-note">暂缺：{chartData.missingSeries.join("、")}</p> : null}
             {chart.id === "corridor" ? <p className="liquidity-source">Wind · SRF：<a href="https://www.newyorkfed.org/markets/desk-operations/repo" target="_blank" rel="noreferrer">纽约联储</a></p> : null}
+            {chart.id === "reserves" ? <p className="liquidity-source">分档参考所提供研报：稀缺 &lt;10%，充足 10%–12%，充裕门槛约 12%–13%（过渡区）。为经验区间，非监管标准。</p> : null}
           </article>;
         })}
       </div>

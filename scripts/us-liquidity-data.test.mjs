@@ -88,6 +88,14 @@ test("all ten charts: units, zero/negative values, reserve ratio, common dates, 
   assert.equal(values[3], -50);
 });
 
+test("reserve chart only displays the ratio while retaining the balance as source data", () => {
+  const chart = liquidityGroups.flatMap(({ charts }) => charts).find(({ id }) => id === "reserves");
+  assert.equal(chart.unit, "%");
+  assert.equal(chart.rightUnit, undefined);
+  assert.deepEqual(chart.series.filter(({ hidden }) => !hidden).map(({ key, axis }) => [key, axis ?? 0]), [["reserve-ratio", 0]]);
+  assert.deepEqual(loadUsLiquidityData(fixture()).charts.reserves.points[0].values, [3000, 12]);
+});
+
 test("Excel error cells are not numeric rates; missing SRF remains missing, not a fabricated upper bound", () => {
   const w = fixture();
   w.Sheets["流动性-离岸"].B2 = { t: "e", v: 7 };

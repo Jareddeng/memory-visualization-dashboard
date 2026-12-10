@@ -7,8 +7,8 @@ export const liquidityGroups = [
     { id: "repo-tail", title: "SOFR 第99百分位与 SOFR 利差", unit: "bp", series: [{ key: "tail", name: "SOFR P99 − SOFR" }] },
     { id: "rrp-balance", title: "隔夜逆回购余额（ON RRP）", unit: "十亿美元", series: [{ key: "rrp", name: "ON RRP 余额" }] },
     { id: "tga", title: "美国财政部一般账户余额（TGA）", unit: "十亿美元", series: [{ key: "tga", name: "TGA 余额" }] },
-    { id: "reserves", title: "银行准备金余额及占总资产比例", unit: "十亿美元", rightUnit: "%", series: [
-      { key: "reserves", name: "准备金余额" }, { key: "reserve-ratio", name: "准备金 / 银行总资产", axis: 1 },
+    { id: "reserves", title: "银行准备金占总资产比例", unit: "%", series: [
+      { key: "reserves", name: "准备金余额", hidden: true }, { key: "reserve-ratio", name: "准备金 / 银行总资产" },
     ] },
   ] },
   { id: "offshore", title: "离岸", charts: [
