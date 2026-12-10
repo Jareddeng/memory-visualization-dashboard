@@ -1,0 +1,40 @@
+[
+  {
+    "id": "2026-12-09-micron-surges-11-percent",
+    "date": "2026-12-09",
+    "type": "市场消息",
+    "impact": "bullish",
+    "importance": "A",
+    "reaction_type": "instant",
+    "pricing_status": "partial",
+    "horizon": "1d",
+    "title": "美光12月9日美股收涨超11%领涨，SK海力士ADR涨4.7%",
+    "product": "DRAM,HBM,NAND",
+    "source": "金十数据",
+    "url": "https://flash.jin10.com/detail/20261210050249146800",
+    "summary": "美东12月9日收盘，美光科技(MU)收涨超11%，领涨费城半导体指数（收涨超2%），SK海力士ADR(SKHY)涨4.7%。三大股指在美联储利率决议公布后一度下挫，随后逆转收涨。此前伯恩斯坦（12月7日下调评级至“与大盘持平”）、Stifel（12月8日）、加拿大皇家银行（12月9日）连续下调美光评级或目标价，利空未能压制股价，存储板块呈现利空出尽反弹特征。当日未见明确的单一基本面催化剂报道。",
+    "transmission_path": "美光单日大涨超11% → 存储/AI芯片风险偏好快速修复 → SK海力士ADR、闪迪等跟涨 → 市场对大行下调目标价的利空明显钝化 → 或预示前期估值调整阶段性见底，但需现货/合约价数据验证基本面支撑",
+    "confidence": "medium",
+    "action": "alert",
+    "review_date": "2026-12-16"
+  },
+  {
+    "id": "2026-12-09-rbc-cuts-micron-target-price",
+    "date": "2026-12-09",
+    "type": "行业分析",
+    "impact": "bearish",
+    "importance": "B",
+    "reaction_type": "sentiment",
+    "pricing_status": "priced",
+    "horizon": "1w",
+    "title": "加拿大皇家银行将美光目标价从1500美元下调至1000美元",
+    "product": "DRAM,HBM,NAND",
+    "source": "金十数据",
+    "url": "https://flash.jin10.com/detail/20261209144412163800",
+    "summary": "加拿大皇家银行（RBC）将美光科技目标价从1500美元下调至1000美元，为近三个交易日第三家跟进下调的大行：12月7日伯恩斯坦将评级从“跑赢大盘”下调至“与大盘持平”（目标价1300→760美元），12月8日Stifel将目标价从1500美元下调至1000美元。机构密集下调反映对存储涨价周期见顶的担忧，但12月9日美光美股逆势收涨超11%，显示该悲观预期已被市场充分定价。",
+    "transmission_path": "大行密集下调美光目标价 → 反映机构担忧存储涨价周期接近尾声 → 但股价逆势大涨表明悲观预期已被充分定价、空头集中回补 → 短期市场情绪与机构观点背离，板块波动或加剧",
+    "confidence": "high",
+    "action": "watch",
+    "review_date": "2026-12-16"
+  }
+]
