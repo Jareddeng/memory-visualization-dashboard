@@ -18873,6 +18873,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2027-01-10"
+    },
+    {
+      "id": "2026-12-11-sk-chairman-memory-demand-strong",
+      "date": "2026-12-11",
+      "type": "市场消息",
+      "impact": "bullish",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "unpriced",
+      "horizon": "longer",
+      "title": "SK集团会长崔泰源：AI智能体与人形机器人将根本改变存储消费模式，存储需求注定强劲",
+      "product": "存储芯片,DRAM,HBM,NAND",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261211143955725800",
+      "summary": "SK集团会长崔泰源于12月11日公开表态：随着AI智能体（AI Agent）和人形机器人的出现，存储芯片的消费模式将发生根本性转变，存储芯片的需求注定会保持强劲。崔泰源为SK海力士母公司SK集团最高负责人，其表态代表存储原厂龙头对AI驱动存储需求的结构性乐观立场。",
+      "transmission_path": "SK集团会长公开表态存储需求结构性强劲 → 强化存储超级周期叙事与多头情绪 → 提升SK海力士等原厂产能扩张与长约（LTA）谈判底气 → 影响市场对2027年及以后供需缺口持续性的预期，支撑存储板块估值",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-10"
     }
   ]
 }
