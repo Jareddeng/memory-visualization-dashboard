@@ -1,6 +1,25 @@
 {
   "records": [
     {
+      "id": "2026-12-11-counterpoint-q3-dram-revenue-surge",
+      "type": "产品数据",
+      "impact": "bullish",
+      "date": "2026-12-11",
+      "title": "Counterpoint：三季度DRAM市场营收同比暴涨369%，三星份额38%居首、SK海力士领跑HBM",
+      "product": "DRAM,HBM",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261211110548372800",
+      "summary": "据Counterpoint公布的2026年第三季度DRAM市场数据：三季度DRAM市场营收同比暴涨369%；三星电子以38%市场份额保持第一；SK海力士领跑HBM领域。",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "transmission_path": "Q3 DRAM营收同比+369% → 存储超级周期强度获硬数据确认 → 原厂营收与盈利预期上修 → 支撑存储板块估值与多头叙事；份额格局（三星38%居首、SK海力士领跑HBM）→ HBM高附加值竞争向SK海力士倾斜 → 影响各家产能分配与HBM定价权",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-10"
+    },
+    {
       "id": "2026-12-10-nomura-us-ai-regulation-memory-demand",
       "type": "行业分析",
       "impact": "neutral",
@@ -94,6 +113,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2026-12-17"
+    },
+    {
+      "id": "2026-12-10-micron-manufacturing-org-restructure",
+      "type": "公司公告",
+      "impact": "neutral",
+      "date": "2026-12-10",
+      "title": "美光重整全球制造组织：卢东晖晋升资深副总裁统筹全球扩产与产能建设",
+      "product": "DRAM,HBM,NAND,晶圆产能",
+      "source": "闪存市场（CFM）",
+      "url": "https://www.chinaflashmarket.com/a/184495",
+      "summary": "美光近期启动全球制造组织重整：原台湾美光董事长及亚洲区DRAM前段制造负责人卢东晖自12月1日起晋升为美光资深副总裁，全面接管全球制造扩展暨产能建置（Global Manufacturing Expansion & Enablement）业务，此次人事调整凸显美光在跨国晶圆厂建设、设备导入及产能开出上的执行效率诉求；组织重整伴随中国台湾三家法人实体领导层同步调整。美光正同步在美国（爱达荷州、纽约州）、中国台湾、日本（广岛）、新加坡及印度等地推进制造与封装产能扩建，加速产能落地已成为其抢占AI存储商机的核心关键。",
+      "importance": "B",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1q",
+      "transmission_path": "全球制造组织重整、扩产统筹权集中 → 跨国建厂、设备导入与技术转移执行效率提升 → 美光DRAM/HBM/NAND新产能开出节奏加快 → 影响全球存储供给增量与价格周期节奏",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-09"
     },
     {
       "id": "2026-12-09-phison-nov-revenue-record-high",
