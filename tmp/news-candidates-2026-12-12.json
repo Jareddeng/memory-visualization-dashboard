@@ -1,21 +1,21 @@
 [
   {
-    "id": "2026-12-09-bloomberg-smartphone-memory-contract-price-drop",
-    "date": "2026-12-09",
-    "type": "行业分析",
-    "impact": "bearish",
-    "importance": "A",
-    "reaction_type": "sentiment",
-    "pricing_status": "partial",
-    "horizon": "1w",
-    "title": "彭博社：手机存储芯片合约价近两年首跌，AI内存超级周期裂痕渐显",
-    "product": "DRAM,NAND,存储芯片",
-    "source": "IT之家",
-    "url": "https://www.ithome.com/1/039/668.htm",
-    "summary": "彭博社12月9日长篇报道指出全球存储行业超级周期出现裂痕：智能手机存储芯片合约价近两年多来首次下跌，11月手机用eMMC/UFS均价下跌逾3%，部分型号跌幅达4%-6%；最大存储制造商报价趋于平稳，数据中心服务器关键组件交货时间缩短。Counterpoint数据显示三季度全球智能手机出货量同比下降1%，为2021年以来首次连续下滑。存储芯片约占智能手机物料成本的18%-20%。",
-    "transmission_path": "智能手机存储合约价下跌→消费级存储需求走弱信号确认→存储原厂营收结构进一步向AI/HBM倾斜→通用DRAM/NAND产能释放增加→价格下行压力向更多品类蔓延→存储股估值承压",
+    "id": "2026-12-11-rapidus-8hbm-chiplet-prototype",
+    "date": "2026-12-11",
+    "type": "产品数据",
+    "impact": "neutral",
+    "importance": "B",
+    "reaction_type": "archive",
+    "pricing_status": "unpriced",
+    "horizon": "longer",
+    "title": "Rapidus在SEMICON Japan展示集成8组HBM的600毫米面板级芯粒封装原型",
+    "product": "HBM,先进封装",
+    "source": "DIGITIMES",
+    "url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html",
+    "summary": "12月11日，Rapidus在SEMICON Japan 2026上首次展示接近产品形态的芯粒（Chiplet）封装原型：采用600毫米见方RDL（再布线层）中介层面板，单个芯粒集成2颗逻辑芯片和8组HBM，芯粒尺寸50×52毫米，一块面板可布局约121颗芯粒。该方案以面板级封装提升大尺寸AI封装的面积利用率，显示日本先进封装产业正尝试切入AI芯片供应链。",
+    "transmission_path": "若Rapidus 600毫米面板级封装后续量产落地，将为大尺寸AI芯片封装新增供给路径，长期或缓解CoWoS类先进封装产能约束、降低HBM集成封装成本，并对TSMC先进封装主导地位形成潜在竞争。",
     "confidence": "high",
-    "action": "deep_tracking",
-    "review_date": "2026-12-16"
+    "action": "watch",
+    "review_date": "2027-01-10"
   }
 ]
