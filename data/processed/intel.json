@@ -362,6 +362,25 @@
       "review_date": "2027-01-08"
     },
     {
+      "id": "2026-12-09-bloomberg-smartphone-memory-contract-price-drop",
+      "type": "行业分析",
+      "impact": "bearish",
+      "date": "2026-12-09",
+      "title": "彭博社：手机存储芯片合约价近两年首跌，AI内存超级周期裂痕渐显",
+      "product": "DRAM,NAND,存储芯片",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/039/668.htm",
+      "summary": "彭博社12月9日长篇报道指出全球存储行业超级周期出现裂痕：智能手机存储芯片合约价近两年多来首次下跌，11月手机用eMMC/UFS均价下跌逾3%，部分型号跌幅达4%-6%；最大存储制造商报价趋于平稳，数据中心服务器关键组件交货时间缩短。Counterpoint数据显示三季度全球智能手机出货量同比下降1%，为2021年以来首次连续下滑。存储芯片约占智能手机物料成本的18%-20%。",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1w",
+      "transmission_path": "智能手机存储合约价下跌→消费级存储需求走弱信号确认→存储原厂营收结构进一步向AI/HBM倾斜→通用DRAM/NAND产能释放增加→价格下行压力向更多品类蔓延→存储股估值承压",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2026-12-16"
+    },
+    {
       "id": "2026-12-08-samsung-dram-q4-price-hike",
       "type": "行业分析",
       "impact": "bullish",
