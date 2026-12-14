@@ -19082,6 +19082,44 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2026-12-18"
+    },
+    {
+      "id": "2026-12-11-us-chip-stocks-friday-rebound",
+      "date": "2026-12-11",
+      "type": "市场消息",
+      "impact": "neutral",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "priced",
+      "horizon": "1d",
+      "title": "美股芯片股周五大幅反弹：费半收涨4.24%，美光涨6.62%、博通涨8.72%，戴尔逆市跌9.05%",
+      "product": "DRAM,芯片,AI服务器,半导体设备",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261212050305680800",
+      "summary": "12月11日（美东周五）美股收盘，前一日因AI融资担忧遭抛售的芯片股强势反弹：费城半导体指数收涨4.24%，博通(AVGO.O)涨8.72%，美光(MU.O)涨6.62%，阿斯麦(ASML.O)涨5.3%，AMD、英特尔均有上涨；纳指涨1.09%。戴尔(DELL.N)逆市大跌9.05%，为AI服务器链条主要弱项。存储/算力芯片与服务器OEM走势明显分化。",
+      "transmission_path": "周四AI融资恐慌抛售後周五空头回补与逢低买盘推动芯片股反弹，美光领涨显示资金仍视存储为AI算力核心资产；但戴尔大跌9%提示AI服务器OEM端需求或利润率隐忧，若服务器出货指引走弱，服务器DRAM/HBM采购节奏可能放缓，需跟踪戴尔财报电话会解释。",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2026-12-18"
+    },
+    {
+      "id": "2026-12-11-us-quantum-semiconductor-export-license",
+      "date": "2026-12-11",
+      "type": "政策事件",
+      "impact": "bearish",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "title": "美国宣布对关键量子及半导体商品、软件和技术实施出口许可要求",
+      "product": "半导体,芯片,半导体设备",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261212030336912800",
+      "summary": "美国宣布对部分对国家安全至关重要的关键量子及半导体商品、软件和技术实施许可要求。快讯未披露具体管制清单、适用国家与生效时间，属出口管制体系的进一步扩展。",
+      "transmission_path": "美国出口许可新规→量子及半导体相关商品、软件与技术跨境流动受限→中国先进制程与存储产业获取海外设备、技术及软件难度上升→国产半导体设备材料替代逻辑强化，同时全球供应链合规成本抬升。",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2026-12-18"
     }
   ]
 }
