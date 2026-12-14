@@ -44,6 +44,11 @@ function commentaryDate(entry?: Commentary | DetailedCommentary) {
   return entry.sources.reduce((latest, { date }) => date && date > latest ? date : latest, "");
 }
 
+function compareCommentaryPriority(a: { commentary?: Commentary | DetailedCommentary }, b: { commentary?: Commentary | DetailedCommentary }) {
+  return Number(Boolean(b.commentary)) - Number(Boolean(a.commentary))
+    || commentaryDate(b.commentary).localeCompare(commentaryDate(a.commentary));
+}
+
 const topicNumber = new Intl.NumberFormat("zh-CN-u-nu-hanidec", { useGrouping: false });
 
 function boldLeadSentence(text: string) {
@@ -92,8 +97,9 @@ function releaseTitle(series: Series, period?: string) {
   return span ? `${region}${span}${indicator}` : series.label;
 }
 const shortLabel: Record<string, string> = {
-  "us-jobs": "非农", "us-cpi": "CPI", "us-pce": "PCE", "us-fed": "议息",
+  "us-jobs": "非农", "us-cpi": "CPI", "us-pce": "PCE", "us-fed": "议息会",
   "cn-prices": "CPI/PPI", "cn-pmi": "PMI", "cn-activity": "经济", "cn-credit": "社融", "cn-trade": "进出口",
+  "cn-cewc": "中经会",
 };
 
 function commentaryByEvent(data: MacroCalendarData) {
@@ -151,9 +157,7 @@ export function MacroCalendar({ data, initialDate, initialEventAnchor }: { data:
   const selectedDay = selected.startsWith(month) ? selected
     : events.filter((event) => event.commentary && event.date <= today).at(-1)?.date
       ?? events.filter((event) => event.date <= today).at(-1)?.date ?? events[0]?.date;
-  const releases = events.filter((event) => event.date === selectedDay).sort((a, b) =>
-    Number(Boolean(b.commentary)) - Number(Boolean(a.commentary))
-    || commentaryDate(b.commentary).localeCompare(commentaryDate(a.commentary)));
+  const releases = events.filter((event) => event.date === selectedDay).sort(compareCommentaryPriority);
   const activeRelease = releases.find((event) => `macro-commentary-${event.id}` === selectedEvent)
     ?? releases[0];
   const activeAnchor = activeRelease && `macro-commentary-${activeRelease.id}`;
@@ -243,6 +247,7 @@ export function MacroCalendar({ data, initialDate, initialEventAnchor }: { data:
             {Array.from({ length: count }, (_, i) => {
               const date = `${month}-${pad(i + 1)}`;
               const rows = events.filter((event) => event.date === date);
+              if (rows.length > 2) rows.sort(compareCommentaryPriority);
               const visibleRows = rows.length > 2 ? rows.slice(0, 1) : rows;
               if (!rows.length) return <span key={date} className="macro-calendar-day is-empty" aria-current={date === today ? "date" : undefined}>{i + 1}</span>;
               return <button type="button" key={date} className="macro-calendar-day" aria-current={date === today ? "date" : undefined} aria-pressed={selectedDay === date} aria-label={`${date}：${rows.map((event) => event.label).join("、")}`} onClick={() => chooseDay(date)}>
@@ -284,7 +289,7 @@ export function MacroCalendar({ data, initialDate, initialEventAnchor }: { data:
           <article className="macro-release" id={activeAnchor} key={event.id}>
             <div className="macro-release-head"><h3>{event.title}</h3><span>{event.commentary ? "已有点评" : event.date > today ? "计划发布" : "暂无点评"}</span></div>
             {event.period && <p className="macro-release-period">数据所属期：{event.period}</p>}
-            <p className="macro-calendar-meta">数据发布日期：{event.date} · {regionLabel[event.region]}</p>
+            <p className="macro-calendar-meta">{event.key === "cn-cewc" ? "通稿发布日期" : "数据发布日期"}：{event.date} · {regionLabel[event.region]}</p>
             {event.commentary && "updatedAt" in event.commentary && <p className="macro-calendar-meta">点评整理：{event.commentary.updatedAt}</p>}
             {event.note && <p className="macro-calendar-meta">{event.note}</p>}
             {!event.commentary && <p className="macro-release-empty">{event.date > today ? "数据尚未发布。" : "暂未收录券商点评。"}</p>}

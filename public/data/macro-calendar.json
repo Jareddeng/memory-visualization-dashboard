@@ -1,5 +1,6 @@
 {
   "series": [
+    {"year":2026,"key":"cn-cewc","region":"CN","label":"中央经济工作会议","source":"https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261210_4982281.html","note":"会议于12月9日至10日在北京举行，总结2026年经济工作并部署2027年经济工作。","days":["12-10"]},
     {"year":2026,"key":"cn-trade","region":"CN","label":"中国进出口贸易","source":"https://www.xinhuanet.com/fortune/20261208/e648124a10d54d698d81c5c983b96df5/c.html","days":["12-08"],"periodRule":"previous-month"},
     {"year":2026,"key":"us-jobs","region":"US","label":"非农就业","source":"https://www.bls.gov/schedule/2026/home.htm","days":["01-09","02-11","03-06","04-03","05-08","06-05","07-02","08-07","09-04","10-02","11-06","12-04"],"periodRule":"previous-month"},
     {"year":2026,"key":"us-cpi","region":"US","label":"美国 CPI","source":"https://www.bls.gov/schedule/2026/home.htm","days":["01-13","02-13","03-11","04-10","05-12","06-10","07-14","08-12","09-11","10-14","11-10","12-10"],"periodRule":"previous-month"},
