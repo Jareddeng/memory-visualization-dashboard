@@ -34,6 +34,7 @@ export type MacroCalendarData = {
 };
 
 const regionLabel = { CN: "中国", US: "美国" };
+const featuredCalendarEvent: Record<string, string> = { "2026-12-10": "us-fed" };
 const beijingDate = () => new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Shanghai" }).format(new Date());
 const pad = (number: number) => String(number).padStart(2, "0");
 const https = (url?: string) => url?.startsWith("https://") ? url : undefined;
@@ -247,7 +248,10 @@ export function MacroCalendar({ data, initialDate, initialEventAnchor }: { data:
             {Array.from({ length: count }, (_, i) => {
               const date = `${month}-${pad(i + 1)}`;
               const rows = events.filter((event) => event.date === date);
-              if (rows.length > 2) rows.sort(compareCommentaryPriority);
+              if (rows.length > 2) {
+                const featured = featuredCalendarEvent[date];
+                rows.sort((a, b) => Number(b.key === featured) - Number(a.key === featured) || compareCommentaryPriority(a, b));
+              }
               const visibleRows = rows.length > 2 ? rows.slice(0, 1) : rows;
               if (!rows.length) return <span key={date} className="macro-calendar-day is-empty" aria-current={date === today ? "date" : undefined}>{i + 1}</span>;
               return <button type="button" key={date} className="macro-calendar-day" aria-current={date === today ? "date" : undefined} aria-pressed={selectedDay === date} aria-label={`${date}：${rows.map((event) => event.label).join("、")}`} onClick={() => chooseDay(date)}>
