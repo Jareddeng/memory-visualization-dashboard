@@ -976,6 +976,10 @@ h2 {
 .macro-calendar-agenda strong { margin-left: auto; }
 .macro-calendar-undated { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 12px; color: var(--subtle); font-size: 13px; }
 .macro-calendar-details h2 { margin-bottom: 4px; }
+.macro-release-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 12px; border-bottom: 1px solid var(--line); }
+.macro-release-tabs button { max-width: 100%; padding: 8px 12px; border: 1px solid var(--line); border-bottom: 2px solid transparent; border-radius: 6px 6px 0 0; background: transparent; color: inherit; overflow-wrap: anywhere; }
+.macro-release-tabs button[aria-selected="true"] { background: #e4f3ef; border-bottom-color: #137d70; color: #095b50; font-weight: 650; }
+.macro-release-tabs + [role="tabpanel"] .macro-release { border-top: 0; margin-top: 0; }
 .macro-release { border-top: 1px solid var(--line); margin-top: 14px; padding-top: 12px; overflow-wrap: anywhere; }
 .macro-release[id] { scroll-margin-top: 140px; }
 .macro-release-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }

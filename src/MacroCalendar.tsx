@@ -38,6 +38,12 @@ const beijingDate = () => new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Sha
 const pad = (number: number) => String(number).padStart(2, "0");
 const https = (url?: string) => url?.startsWith("https://") ? url : undefined;
 
+function commentaryDate(entry?: Commentary | DetailedCommentary) {
+  if (!entry) return "";
+  if ("updatedAt" in entry) return entry.updatedAt;
+  return entry.sources.reduce((latest, { date }) => date && date > latest ? date : latest, "");
+}
+
 const topicNumber = new Intl.NumberFormat("zh-CN-u-nu-hanidec", { useGrouping: false });
 
 function boldLeadSentence(text: string) {
@@ -113,12 +119,13 @@ export function macroCommentarySearchEntries(data: MacroCalendarData) {
   })).sort((a, b) => b.date.localeCompare(a.date));
 }
 
-export function MacroCalendar({ data, initialDate }: { data: MacroCalendarData; initialDate?: string }) {
+export function MacroCalendar({ data, initialDate, initialEventAnchor }: { data: MacroCalendarData; initialDate?: string; initialEventAnchor?: string }) {
   const today = beijingDate();
   const years = [...new Set(data.series.map(({ year }) => year))].sort((a, b) => a - b);
   const [month, setMonth] = React.useState(() => initialDate?.slice(0, 7) ?? (years.includes(Number(today.slice(0, 4))) ? today.slice(0, 7) : `${years.at(-1)}-12`));
   const [region, setRegion] = React.useState<Region | "all">("all");
   const [selected, setSelected] = React.useState(initialDate ?? "");
+  const [selectedEvent, setSelectedEvent] = React.useState(initialEventAnchor);
   const [pickerYear, setPickerYear] = React.useState<number | null>(null);
   const [choosingYear, setChoosingYear] = React.useState(false);
   const pickerYearIndex = pickerYear === null ? -1 : years.indexOf(pickerYear);
@@ -144,18 +151,26 @@ export function MacroCalendar({ data, initialDate }: { data: MacroCalendarData; 
   const selectedDay = selected.startsWith(month) ? selected
     : events.filter((event) => event.commentary && event.date <= today).at(-1)?.date
       ?? events.filter((event) => event.date <= today).at(-1)?.date ?? events[0]?.date;
-  const releases = events.filter((event) => event.date === selectedDay);
+  const releases = events.filter((event) => event.date === selectedDay).sort((a, b) =>
+    Number(Boolean(b.commentary)) - Number(Boolean(a.commentary))
+    || commentaryDate(b.commentary).localeCompare(commentaryDate(a.commentary)));
+  const activeRelease = releases.find((event) => `macro-commentary-${event.id}` === selectedEvent)
+    ?? releases[0];
+  const activeAnchor = activeRelease && `macro-commentary-${activeRelease.id}`;
+  const hasTabs = releases.length > 1;
   const nextDay = events.find((event) => event.date >= today)?.date;
   const nextEvents = events.filter((event) => event.date === nextDay);
-  const chooseDay = (date: string) => {
+  const chooseDay = (date: string, anchor?: string) => {
     setSelected(date);
+    setSelectedEvent(anchor);
     if (window.matchMedia("(max-width: 1100px)").matches) details.current?.scrollIntoView({ block: "start" });
   };
-  const changeMonth = (value: string) => { setMonth(value); setSelected(""); setPickerYear(null); };
+  const changeMonth = (value: string) => { setMonth(value); setSelected(""); setSelectedEvent(undefined); setPickerYear(null); };
   const stepPickerYear = (direction: -1 | 1) => {
     pickerLevel.current?.focus();
     setPickerYear(years[pickerYearIndex + direction]);
   };
+  const event = activeRelease;
   return (
     <section className="macro-calendar" aria-labelledby="macro-calendar-title">
       <header className="macro-calendar-head">
@@ -218,7 +233,7 @@ export function MacroCalendar({ data, initialDate }: { data: MacroCalendarData; 
             <strong>{nextDay === today ? "今日发布" : `还有 ${daysUntil(nextDay, today)} 天`}</strong>
           </button>}
           <div className="macro-calendar-legend" role="group" aria-label="地区图例">
-            {(["all", "CN", "US"] as const).map((key) => <button type="button" key={key} aria-pressed={region === key} onClick={() => { setRegion(key); setSelected(""); }}>
+            {(["all", "CN", "US"] as const).map((key) => <button type="button" key={key} aria-pressed={region === key} onClick={() => { setRegion(key); setSelected(""); setSelectedEvent(undefined); }}>
               {key !== "all" && <i className={key} aria-hidden="true" />}{key === "all" ? "全部" : regionLabel[key]}
             </button>)}
           </div>
@@ -238,14 +253,35 @@ export function MacroCalendar({ data, initialDate }: { data: MacroCalendarData; 
             })}
           </div>
           <ul className="macro-calendar-agenda" aria-label="本月重点发布">
-            {events.map((event) => <li key={event.id}><button type="button" aria-pressed={selectedDay === event.date} onClick={() => chooseDay(event.date)}><time dateTime={event.date}>{event.date.slice(5)}</time><span>{event.title}</span>{event.commentary ? <strong>已有点评</strong> : event.date >= today ? <strong>{event.date === today ? "今日" : `${daysUntil(event.date, today)} 天后`}</strong> : null}</button></li>)}
+            {events.map((event) => <li key={event.id}><button type="button" aria-pressed={activeRelease?.id === event.id} onClick={() => chooseDay(event.date, `macro-commentary-${event.id}`)}><time dateTime={event.date}>{event.date.slice(5)}</time><span>{event.title}</span>{event.commentary ? <strong>已有点评</strong> : event.date >= today ? <strong>{event.date === today ? "今日" : `${daysUntil(event.date, today)} 天后`}</strong> : null}</button></li>)}
           </ul>
           {undated.length > 0 && <div className="macro-calendar-undated"><strong>日期待确认</strong>{undated.map((event) => <span key={event.label}>{event.label}</span>)}</div>}
         </div>
         <section className="panel macro-calendar-details" ref={details} aria-label="当日数据与点评">
           <h2>当日数据点评</h2>
           <p className="macro-calendar-meta">{selectedDay ?? month} · {releases.length ? `${releases.length} 项数据发布` : "暂无重点发布记录"}</p>
-          {releases.map((event) => <article className="macro-release" id={`macro-commentary-${event.id}`} key={event.id}>
+          {hasTabs && <div className="macro-release-tabs" role="tablist" aria-label="当日发布议题">
+            {releases.map((event, index) => {
+              const anchor = `macro-commentary-${event.id}`;
+              const active = anchor === activeAnchor;
+              return <button type="button" role="tab" key={event.id} id={`tab-${anchor}`}
+                aria-selected={active} aria-controls="macro-active-release" tabIndex={active ? 0 : -1}
+                onClick={() => setSelectedEvent(anchor)} onKeyDown={(keyEvent) => {
+                  const last = releases.length - 1;
+                  const target = keyEvent.key === "ArrowLeft" ? (index + last) % releases.length
+                    : keyEvent.key === "ArrowRight" ? (index + 1) % releases.length
+                    : keyEvent.key === "Home" ? 0 : keyEvent.key === "End" ? last : null;
+                  if (target === null) return;
+                  keyEvent.preventDefault();
+                  const nextAnchor = `macro-commentary-${releases[target].id}`;
+                  setSelectedEvent(nextAnchor);
+                  document.getElementById(`tab-${nextAnchor}`)?.focus();
+                }}>{event.title}</button>;
+            })}
+          </div>}
+          {event && <div id={hasTabs ? "macro-active-release" : undefined} role={hasTabs ? "tabpanel" : undefined}
+            aria-labelledby={hasTabs ? `tab-${activeAnchor}` : undefined} tabIndex={hasTabs ? 0 : undefined}>
+          <article className="macro-release" id={activeAnchor} key={event.id}>
             <div className="macro-release-head"><h3>{event.title}</h3><span>{event.commentary ? "已有点评" : event.date > today ? "计划发布" : "暂无点评"}</span></div>
             {event.period && <p className="macro-release-period">数据所属期：{event.period}</p>}
             <p className="macro-calendar-meta">数据发布日期：{event.date} · {regionLabel[event.region]}</p>
@@ -261,7 +297,8 @@ export function MacroCalendar({ data, initialDate }: { data: MacroCalendarData; 
                 <small>{source.date ? `研报日期：${source.date}` : "研报日期未核实"}</small>
               </li>)}</ul>
             </>)}
-          </article>)}
+          </article>
+          </div>}
         </section>
       </div>
     </section>

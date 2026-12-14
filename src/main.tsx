@@ -937,7 +937,7 @@ function App() {
   const [selectedReportSlug, setSelectedReportSlug] = React.useState<string | null>(null);
   const [activeReportTab, setActiveReportTab] = React.useState<ReportTab>("body");
   const [activeMacroPeriodId, setActiveMacroPeriodId] = React.useState<string | null>(null);
-  const [macroSearchJump, setMacroSearchJump] = React.useState<{ date: string; revision: number }>();
+  const [macroSearchJump, setMacroSearchJump] = React.useState<{ date: string; anchor?: string; revision: number }>();
   const [activeResearchId, setActiveResearchId] = React.useState<string | null>(null);
   const [query, setQuery] = React.useState("");
   const { data, errors, pending, loading, usIndices, usMarket, macroCalendar, generatedAt } = useDashboardData(activeSector, activePage);
@@ -1026,7 +1026,7 @@ function App() {
     if (item.target.reportSlug) setSelectedReportSlug(item.target.reportSlug);
     if (item.target.periodId) setActiveMacroPeriodId(item.target.periodId);
     const releaseDate = item.target.macroReleaseDate;
-    if (releaseDate) setMacroSearchJump(current => ({ date: releaseDate, revision: (current?.revision ?? 0) + 1 }));
+    if (releaseDate) setMacroSearchJump(current => ({ date: releaseDate, anchor: item.target.anchorId, revision: (current?.revision ?? 0) + 1 }));
     if (item.target.researchId) setActiveResearchId(item.target.researchId);
     setActiveSector(item.target.sector ?? "tech");
     setActivePage(item.target.page);
@@ -1147,7 +1147,7 @@ function App() {
           : activeSector === "macro" && activePage === "markets"
             ? <MacroMarketsPage data={data.macro} tracker={data.trackers.macro_institutional_charts} activePeriodId={activeMacroPeriodId} onPeriodChange={setActiveMacroPeriodId} />
           : activeSector === "macro" && activePage === "macro-calendar"
-            ? macroCalendar.data?.series.length ? <MacroCalendar key={macroSearchJump?.revision} initialDate={macroSearchJump?.date} data={macroCalendar.data} /> : <section className="panel"><h2>宏观数据点评</h2><p role="status">{macroCalendar.error ? "宏观日历暂时无法加载" : macroCalendar.data ? "暂无已收录日程" : "正在加载宏观日历"}</p></section>
+            ? macroCalendar.data?.series.length ? <MacroCalendar key={macroSearchJump?.revision} initialDate={macroSearchJump?.date} initialEventAnchor={macroSearchJump?.anchor} data={macroCalendar.data} /> : <section className="panel"><h2>宏观数据点评</h2><p role="status">{macroCalendar.error ? "宏观日历暂时无法加载" : macroCalendar.data ? "暂无已收录日程" : "正在加载宏观日历"}</p></section>
           : activeSector === "us"
               ? <UsMarketPage page={activePage} indices={usIndices} market={usMarket} />
           : <EmptySectorPage sector={activeSector} page={activePage} />}
