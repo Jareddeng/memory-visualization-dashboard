@@ -3426,7 +3426,7 @@
       "kind": "line",
       "unit": "%",
       "sourceFile": "宏观-总表.xlsx",
-      "latestDate": "2026-12-11",
+      "latestDate": "2026-12-14",
       "series": [
         {
           "name": "2年期美债收益率",
@@ -14374,6 +14374,10 @@
             {
               "date": "2026-12-11",
               "value": 4.74
+            },
+            {
+              "date": "2026-12-14",
+              "value": 4.72
             }
           ]
         },
@@ -25323,6 +25327,10 @@
             {
               "date": "2026-12-11",
               "value": 4.25
+            },
+            {
+              "date": "2026-12-14",
+              "value": 4.25
             }
           ]
         }
@@ -25665,6 +25673,10 @@
             {
               "date": "2026-10",
               "value": 7.2
+            },
+            {
+              "date": "2026-11",
+              "value": 7
             }
           ]
         },
@@ -25998,11 +26010,15 @@
             {
               "date": "2026-10",
               "value": 7.1
+            },
+            {
+              "date": "2026-11",
+              "value": 7.1
             }
           ]
         }
       ],
-      "latestDate": "2026-10"
+      "latestDate": "2026-11"
     },
     {
       "id": "new-loans",
@@ -26010,7 +26026,7 @@
       "kind": "seasonal-line",
       "unit": "亿元",
       "sourceFile": "宏观-总表.xlsx",
-      "latestDate": "2026-10",
+      "latestDate": "2026-11",
       "series": [
         {
           "name": "2022",
@@ -26269,7 +26285,7 @@
             },
             {
               "date": "11",
-              "value": null
+              "value": 713
             },
             {
               "date": "12",
@@ -26285,7 +26301,7 @@
       "kind": "seasonal-line",
       "unit": "亿元",
       "sourceFile": "宏观-总表.xlsx",
-      "latestDate": "2026-10",
+      "latestDate": "2026-11",
       "series": [
         {
           "name": "2022",
@@ -26540,11 +26556,11 @@
             },
             {
               "date": "10",
-              "value": 11429
+              "value": 11487
             },
             {
               "date": "11",
-              "value": null
+              "value": 15998
             },
             {
               "date": "12",
