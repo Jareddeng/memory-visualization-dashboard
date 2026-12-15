@@ -58,13 +58,16 @@ function boldLeadSentence(text: string) {
 }
 
 function CommentaryCard({ entry }: { entry: DetailedCommentary }) {
+  const institutions = new Set(entry.topics.flatMap(({ views }) =>
+    views.map(({ source }) => entry.sources[source - 1].institution.trim())));
+  const hasMultipleInstitutions = institutions.size > 1;
   return <div className="macro-commentary-body">
     <section><h4>数据速览</h4>
       <ul>{entry.overview.map((line, index) => <li key={index}>{line}</li>)}</ul>
     </section>
     <section><h4>核心观点</h4>
-      {entry.consensus && <p><strong className="macro-consensus-label">共识：</strong>{boldLeadSentence(entry.consensus)}</p>}
-      <p className={entry.consensus ? "macro-disagreement-divider" : undefined}><strong className="macro-disagreement-label">分歧</strong></p>
+      {entry.consensus && <p>{hasMultipleInstitutions && <strong className="macro-consensus-label">共识：</strong>}{boldLeadSentence(entry.consensus)}</p>}
+      {hasMultipleInstitutions && <p className={entry.consensus ? "macro-disagreement-divider" : undefined}><strong className="macro-disagreement-label">分歧</strong></p>}
       {entry.topics.map((topic, index) => <div className="macro-commentary-topic" key={topic.title}>
         <h5>{topicNumber.format(index + 1)}、{topic.title}</h5>
         <ul>{topic.views.map(({source, text}) => {
