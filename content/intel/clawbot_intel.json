@@ -19234,6 +19234,44 @@
       "confidence": "medium",
       "action": "watch",
       "review_date": "2026-12-19"
+    },
+    {
+      "id": "2026-12-15-sk-hynix-japan-fab",
+      "date": "2026-12-15",
+      "type": "产业链跟踪",
+      "impact": "bullish",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "unpriced",
+      "horizon": "longer",
+      "title": "SK海力士拟在日本建设首座晶圆厂，投资规模达数千亿日元",
+      "product": "DRAM,NAND,晶圆厂",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261215065008830800",
+      "summary": "据《日本经济新闻》报道，SK海力士计划在日本建设其首座晶圆厂，投资规模预计达数千亿日元，并计划在东京地区设立研发中心，以更接近原材料和设备供应源。报道称此次扩张由AI需求增长驱动。此前SK海力士因难以获得美国政府批准，已放弃在纽约建设存储芯片工厂园区的计划。",
+      "transmission_path": "SK海力士日本建厂→更靠近上游设备与材料供应源→中长期新增DRAM/NAND产能→供应紧张边际缓解→存储价格涨幅趋于回落",
+      "confidence": "medium",
+      "action": "deep_tracking",
+      "review_date": "2027-01-14"
+    },
+    {
+      "id": "2026-12-14-memory-price-divergence",
+      "date": "2026-12-14",
+      "type": "产品数据",
+      "impact": "neutral",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1w",
+      "title": "存储涨价潮分化：NAND现货跌幅扩大，DRAM合约价涨幅收窄",
+      "product": "NAND,DRAM",
+      "source": "快科技",
+      "url": "https://news.mydrivers.com/1/1173/1173106.htm",
+      "summary": "WSTS将2027年全球存储市场增速预期由32%上调至50%。三季度DRAM产业收入环比增长24.5%（Samsung 37.8%、SK Hynix 28.7%、Micron 20.6%），但DRAM合约价涨幅持续收窄（二季度约80%→三季度约40%→四季度预期10-15%）。NAND侧走弱明显：512Gb TLC NAND晶圆现货周跌8.18%，消费级NAND现货近一月累计跌约20%，11月NAND合约价环比下跌8%（23个月来首次下跌）。",
+      "transmission_path": "NAND现货与合约价率先回落→消费类存储供需再平衡→模组厂成本压力边际缓解，原厂NAND盈利承压→DRAM合约涨幅收窄→关注四季度服务器DRAM与企业级SSD是否跟随松动",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2026-12-21"
     }
   ]
 }
