@@ -1,0 +1,21 @@
+[
+  {
+    "id": "2026-12-15-cfm-mobile-nand-price-forecast",
+    "date": "2026-12-15",
+    "type": "行业分析",
+    "impact": "bearish",
+    "importance": "B",
+    "reaction_type": "sentiment",
+    "pricing_status": "partial",
+    "horizon": "longer",
+    "title": "CFM：预计2027年Q2 Mobile NAND迎价格拐点，DDR5 RDIMM高位持稳",
+    "product": "NAND,Mobile NAND,DDR5",
+    "source": "CFM闪存市场",
+    "url": "https://finance.ifeng.com/c/8ys9SPmipwx",
+    "summary": "CFM闪存市场12月15日发布存储市场展望报告，预计2027年第二季度Mobile NAND将迎来价格拐点。同时预计2027年服务器DDR5 RDIMM价格走势为高位持稳、第四季度小幅回落，当前DDR5 RDIMM价格已逐步逼近长期协议（LTA）价格上限。",
+    "transmission_path": "CFM发布Mobile NAND价格拐点与DRAM高位持稳预测→市场修正2027年存储持续涨价预期→存储原厂与下游厂商合约谈判和定价策略调整→NAND相关标的估值承压，DRAM高位预期获强化",
+    "confidence": "medium",
+    "action": "watch",
+    "review_date": "2026-01-14"
+  }
+]
