@@ -19576,6 +19576,44 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2026-12-22"
+    },
+    {
+      "id": "2026-12-16-counterpoint-refurbished-dram-forecast",
+      "date": "2026-12-16",
+      "type": "行业分析",
+      "impact": "bullish",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "Counterpoint：存储短缺迫使手机厂商转向翻新DRAM，2027年翻新存储机型出货或超5000万部",
+      "product": "DRAM,存储芯片,智能手机",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261216175654054800",
+      "summary": "Counterpoint Research最新表示，存储短缺迫使手机厂商转向翻新DRAM。预计2026年搭载翻新存储芯片的智能手机出货量约2000万部，2027年将增至逾5000万部；到2027年，全球智能手机出货总量预计进一步下降6%，而搭载翻新存储芯片的机型占全球智能手机出货量的比重有望从1.9%升至4.9%。",
+      "transmission_path": "存储芯片供应短缺、原厂产能优先分配给HBM与服务器等高附加值产品 → 消费级DRAM供应不足、采购成本上升 → 手机厂商采用翻新存储芯片以维持低端机型成本 → 反映存储涨价的极端传导路径，同时压制终端出货总量。",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-15"
+    },
+    {
+      "id": "2026-12-16-zte-cxmt-share-issuance",
+      "date": "2026-12-16",
+      "type": "公司公告",
+      "impact": "bullish",
+      "importance": "B",
+      "reaction_type": "instant",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "title": "中兴通讯拟向长鑫存储香港子公司发行1.48亿股H股，募资全部用于算力产品研发",
+      "product": "DRAM,存储芯片,算力芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261216204300858800",
+      "summary": "中兴通讯12月16日公告，董事会审议通过向长鑫存储技术(香港)有限公司发行新H股议案，发行数量147,944,377股，发行价格为基准价格的95%，募集资金净额全部用于加强公司算力产品研发投入。认购方长鑫存储技术（香港）有限公司为长鑫科技全资附属公司，主要从事半导体芯片销售。",
+      "transmission_path": "长鑫存储（国产DRAM原厂）战略入股中兴通讯 → 国产存储原厂与算力设备厂商深度绑定 → 国产DRAM在服务器与算力基础设施中的导入通道拓宽 → 国内存储-算力供应链协同增强，或加速国产替代进程。",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-12-23"
     }
   ]
 }
