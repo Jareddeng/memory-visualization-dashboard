@@ -19899,6 +19899,25 @@
       "confidence": "high",
       "action": "archive",
       "review_date": "2026-12-25"
+    },
+    {
+      "id": "2026-12-16-samsung-ai-memory-roadmap",
+      "date": "2026-12-16",
+      "type": "产品数据",
+      "impact": "bullish",
+      "importance": "A",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "longer",
+      "title": "三星公布AI与通用内存路线图：DDR6/LPDDR7力争2030年前商用，KV Cache或耗尽全球存储供给",
+      "product": "DRAM,HBM,NAND,LPDDR",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/332.htm",
+      "summary": "三星电子12月16日在首尔AISFC 2026大会公布AI内存与通用内存路线图：下一代DDR6和LPDDR7目标2030年前实现商用，HBM5已在开发中、后续规划HBM6；三星高管警告称若KV Cache技术被应用于所有AI模型，可能耗尽全球DRAM和NAND供给；同时宣布与首尔国立大学等机构合作推进下一代存储研发，其AI内存方案已获多家全球顶级AI公司采用。",
+      "transmission_path": "三星高端路线图强化AI内存长期需求叙事 → KV Cache等AI内存功能放大服务器DRAM与NAND单机用量 → 原厂产能向HBM与先进制程倾斜 → 通用存储供给持续受限、合约价与资本开支预期获长期支撑",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-15"
     }
   ]
 }
