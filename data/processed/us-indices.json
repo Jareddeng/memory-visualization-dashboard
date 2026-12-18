@@ -9076,6 +9076,6 @@
     }
   ],
   "source": "Yahoo Finance chart API range=1y (completed daily close)",
-  "generated_at": "2026-12-17T14:18:26.940Z",
-  "warning": "部分美股指数在线更新失败，已使用既有数据: ^IXIC: HTTP 429; ^GSPC: HTTP 429; ^DJI: HTTP 429"
+  "generated_at": "2026-12-18T00:18:47.639Z",
+  "warning": "部分美股指数在线更新失败，已使用既有数据: ^IXIC: HTTP 403; ^GSPC: HTTP 403; ^DJI: HTTP 403"
 }
