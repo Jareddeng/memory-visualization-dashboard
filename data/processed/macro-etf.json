@@ -3028,6 +3028,6 @@
     }
   ],
   "source": "Yahoo Finance chart API range=1y (completed daily close)",
-  "generated_at": "2026-12-18T00:18:44.474Z",
-  "warning": "部分TMF在线更新失败，已使用既有数据: TMF: HTTP 403"
+  "generated_at": "2026-12-18T04:22:28.136Z",
+  "warning": "部分TMF在线更新失败，已使用既有数据: TMF: HTTP 429"
 }
