@@ -1,6 +1,25 @@
 {
   "records": [
     {
+      "id": "2026-12-19-citi-memory-gap-peak-2027",
+      "type": "行业分析",
+      "impact": "bullish",
+      "date": "2026-12-19",
+      "title": "花旗：存储供需缺口2027年四季度见顶，DRAM缺口13.9%、NAND缺口8.3%，HBM缺口2027年扩至9%",
+      "product": "DRAM,NAND,HBM",
+      "source": "ChipSourceTek",
+      "url": "https://www.chipsourcetek.com/Industry-News/7375.html",
+      "summary": "12月19日行业分析援引机构预测：花旗以供需比率衡量需求超过供应的幅度——DRAM将在2027年四季度触及13.9%的峰值缺口，NAND在2028年一季度达到8.3%，此后数月才略有缓解；SemiAnalysis口径略有不同——HBM供应缺口从2025年的5%扩大到2026年的6%，2027年进一步扩大至9%。两家机构指向一致：缺口峰值落在2027年，此前几乎不会明显收窄。分析同时指出连锁效应：HBM依赖DRAM产能，产能向DRAM倾斜反过来加剧NAND紧张，三大原厂持续将产能转向高层数3D NAND与企业级SSD，MLC、SLC等成熟型NAND供给进一步缩减，短缺在DRAM与NAND之间循环放大。",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "transmission_path": "机构量化缺口峰值时点（2027Q4）→强化2027-2028年存储卖方市场与长约锁定逻辑→支撑三大原厂合约价谈判地位与资本开支意愿→沿设备、材料、封测需求预期传导；买方谈判地位在峰值前难有实质改善",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2026-01-18"
+    },
+    {
       "id": "2026-12-18-jingcun-tech-ipo-debut",
       "type": "市场消息",
       "impact": "neutral",
@@ -37,6 +56,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2027-01-17"
+    },
+    {
+      "id": "2026-12-18-cxmt-invests-storage-test-equipment",
+      "type": "产业链跟踪",
+      "impact": "bullish",
+      "date": "2026-12-18",
+      "title": "联讯仪器子公司武汉联讯增资扩股引入长鑫芯越，加码存储测试设备产业化",
+      "product": "存储测试设备,DRAM,NAND",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261218192627471800",
+      "summary": "12月18日，联讯仪器公告：公司变更部分募投项目实施主体，\"存储测试设备研发及产业化建设项目\"实施主体之一武汉联讯拟增资扩股引入投资人长鑫芯越——长鑫芯越以5000万元认缴新增注册资本400万元，取得增资后16.67%股权；同时公司向员工持股平台联睿芯存转让武汉联讯20%股权。完成后，联讯仪器对武汉联讯持股由100%降至63.33%，武汉联讯由全资子公司变更为控股子公司。",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1q",
+      "transmission_path": "长鑫存储（CXMT）体系入股国产存储测试设备厂商→存储原厂加速测试环节设备国产化配套→国产存储测试设备验证与订单放量→缓解国内存储扩产的设备瓶颈，沿测试机、探针台等设备链条传导",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2026-01-17"
     },
     {
       "id": "2026-12-17-micron-hbm-price-double-forecast",
