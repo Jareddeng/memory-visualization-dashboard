@@ -1,0 +1,21 @@
+[
+  {
+    "id": "2026-12-17-supermicro-20pb-all-flash-server",
+    "date": "2026-12-17",
+    "type": "产业链跟踪",
+    "impact": "bullish",
+    "importance": "C",
+    "reaction_type": "undervalued",
+    "pricing_status": "unpriced",
+    "horizon": "longer",
+    "title": "Supermicro推出20PB全闪存存储服务器，Solidigm高容量企业级SSD落地AI数据中心",
+    "product": "企业级SSD,NAND",
+    "source": "Supermicro",
+    "url": "https://www.supermicro.com/en/pressreleases/supermicro-pioneers-ultra-capacity-20pb-petascale-all-flash-storage-server-ai-data",
+    "summary": "美东12月17日，Supermicro发布Petascale系列超大容量全闪存存储服务器：4U系统最多支持160块NVMe SSD，原始容量最高20PB，可单机替代整柜42U传统HDD阵列，空间与功耗节省最高约90%；采用AMD EPYC 9005处理器，搭载Solidigm高容量企业级SSD（群联Phison主控方案已支持客户交付），面向AI数据中心的数据湖、分析与软件定义存储负载。Solidigm销售高级副总裁Paul Palonsky表示，高容量SSD技术与全闪存架构结合可帮助客户降低总拥有成本。",
+    "transmission_path": "AI数据中心存储需求持续高增→单机柜20PB全闪存方案加速企业级SSD对HDD阵列的替代→拉动大容量NAND颗粒与SSD主控需求（Solidigm/SK海力士、群联受益）→企业级SSD位元出货与合约价获支撑，沿NAND产业链向上游原厂产能分配与资本开支传导",
+    "confidence": "high",
+    "action": "watch",
+    "review_date": "2026-01-16"
+  }
+]
