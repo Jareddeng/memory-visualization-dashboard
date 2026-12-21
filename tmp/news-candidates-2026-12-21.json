@@ -1,0 +1,21 @@
+[
+  {
+    "id": "2026-12-21-samsung-hbm-share-overtake",
+    "date": "2026-12-21",
+    "type": "行业分析",
+    "impact": "neutral",
+    "importance": "A",
+    "reaction_type": "sentiment",
+    "pricing_status": "partial",
+    "horizon": "1q",
+    "title": "Counterpoint预计Samsung明年HBM出货份额升至40%并反超SK Hynix",
+    "product": "HBM",
+    "source": "金十数据",
+    "url": "https://flash.jin10.com/detail/20261221104055395800",
+    "summary": "Counterpoint Research于12月21日预计，2027年Samsung的HBM出货量市场份额将达到40%，超过SK Hynix的37%并升至第一，Micron预计为23%；2026年三家份额预计分别为31%、46%和22%。该机构还预计，2027年HBM4在各家相关厂商营收中的占比都将达到两位数。",
+    "transmission_path": "HBM份额预期变化会影响存储原厂的竞争格局与估值溢价：若Samsung的份额提升如期兑现，可能削弱SK Hynix的龙头溢价并加剧HBM4领域的出货与价格竞争；若排名切换依赖激进扩产，也可能增加中期行业供给压力。",
+    "confidence": "high",
+    "action": "watch",
+    "review_date": "2027-01-20"
+  }
+]
