@@ -5753,6 +5753,12 @@
               "price": 39,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-12-21",
+              "price": 38.8,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -17261,6 +17267,12 @@
               "price": 67,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-12-21",
+              "price": 66.25,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -28763,6 +28775,12 @@
               "price": 51.33,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-12-21",
+              "price": 50.83,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         }
@@ -33429,6 +33447,12 @@
               "price": 21.2,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-12-14",
+              "price": 21.283,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
             }
           ]
         },
@@ -36751,6 +36775,12 @@
             {
               "date": "2026-12-07",
               "price": 45.087,
+              "source": "WIND",
+              "note": "Imported from local workbook. Confirm unit/source before production use."
+            },
+            {
+              "date": "2026-12-14",
+              "price": 45.333,
               "source": "WIND",
               "note": "Imported from local workbook. Confirm unit/source before production use."
             }
