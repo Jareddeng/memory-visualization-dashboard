@@ -1,78 +1,66 @@
 {
   "latest": [
     {
-      "date": "2026-12-18",
-      "previous_date": "2026-12-17",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
       "ticker": "000001.SS",
       "name": "上证指数",
       "exchange": "SSE",
       "currency": "点",
       "price_basis": "completed_daily_close",
-      "close": 3619.74,
-      "change": 3.7,
-      "change_pct": 0.1
+      "close": 3624.26,
+      "change": 4.52,
+      "change_pct": 0.12
     },
     {
-      "date": "2026-12-18",
-      "previous_date": "2026-12-17",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
       "ticker": "000300.SS",
       "name": "沪深300",
       "exchange": "CSI",
       "currency": "点",
       "price_basis": "completed_daily_close",
-      "close": 3990.7,
-      "change": -1.84,
-      "change_pct": -0.05
+      "close": 3987.46,
+      "change": -3.24,
+      "change_pct": -0.08
     },
     {
-      "date": "2026-12-18",
-      "previous_date": "2026-12-17",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
       "ticker": "000688.SS",
       "name": "科创50",
       "exchange": "SSE",
       "currency": "点",
       "price_basis": "completed_daily_close",
-      "close": 1343.9,
-      "change": 3.78,
-      "change_pct": 0.28
+      "close": 1329.98,
+      "change": -13.92,
+      "change_pct": -1.04
     },
     {
-      "date": "2026-12-18",
-      "previous_date": "2026-12-17",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
       "ticker": "000852.SS",
       "name": "中证1000",
       "exchange": "CSI",
       "currency": "点",
       "price_basis": "completed_daily_close",
-      "close": 6130.16,
-      "change": -73.08,
-      "change_pct": -1.18
+      "close": 6259,
+      "change": 128.84,
+      "change_pct": 2.1
     }
   ],
   "history": [
     {
-      "date": "2025-11-25",
+      "date": "2025-11-26",
       "previous_date": null,
       "ticker": "000001.SS",
       "name": "上证指数",
       "exchange": "SSE",
       "currency": "点",
       "price_basis": "completed_daily_close",
-      "close": 3870.02,
+      "close": 3864.18,
       "change": 0,
       "change_pct": 0
-    },
-    {
-      "date": "2025-11-26",
-      "previous_date": "2025-11-25",
-      "ticker": "000001.SS",
-      "name": "上证指数",
-      "exchange": "SSE",
-      "currency": "点",
-      "price_basis": "completed_daily_close",
-      "close": 3864.18,
-      "change": -5.84,
-      "change_pct": -0.15
     },
     {
       "date": "2025-11-27",
@@ -3171,28 +3159,28 @@
       "change_pct": 0.1
     },
     {
-      "date": "2025-11-25",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
+      "ticker": "000001.SS",
+      "name": "上证指数",
+      "exchange": "SSE",
+      "currency": "点",
+      "price_basis": "completed_daily_close",
+      "close": 3624.26,
+      "change": 4.52,
+      "change_pct": 0.12
+    },
+    {
+      "date": "2025-11-26",
       "previous_date": null,
       "ticker": "000300.SS",
       "name": "沪深300",
       "exchange": "CSI",
       "currency": "点",
       "price_basis": "completed_daily_close",
-      "close": 4490.4,
+      "close": 4517.63,
       "change": 0,
       "change_pct": 0
-    },
-    {
-      "date": "2025-11-26",
-      "previous_date": "2025-11-25",
-      "ticker": "000300.SS",
-      "name": "沪深300",
-      "exchange": "CSI",
-      "currency": "点",
-      "price_basis": "completed_daily_close",
-      "close": 4517.63,
-      "change": 27.23,
-      "change_pct": 0.61
     },
     {
       "date": "2025-11-27",
@@ -6291,28 +6279,28 @@
       "change_pct": -0.05
     },
     {
-      "date": "2025-11-25",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
+      "ticker": "000300.SS",
+      "name": "沪深300",
+      "exchange": "CSI",
+      "currency": "点",
+      "price_basis": "completed_daily_close",
+      "close": 3987.46,
+      "change": -3.24,
+      "change_pct": -0.08
+    },
+    {
+      "date": "2025-11-26",
       "previous_date": null,
       "ticker": "000688.SS",
       "name": "科创50",
       "exchange": "SSE",
       "currency": "点",
       "price_basis": "completed_daily_close",
-      "close": 1302.17,
+      "close": 1315.04,
       "change": 0,
       "change_pct": 0
-    },
-    {
-      "date": "2025-11-26",
-      "previous_date": "2025-11-25",
-      "ticker": "000688.SS",
-      "name": "科创50",
-      "exchange": "SSE",
-      "currency": "点",
-      "price_basis": "completed_daily_close",
-      "close": 1315.04,
-      "change": 12.87,
-      "change_pct": 0.99
     },
     {
       "date": "2025-11-27",
@@ -9411,28 +9399,28 @@
       "change_pct": 0.28
     },
     {
-      "date": "2025-11-25",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
+      "ticker": "000688.SS",
+      "name": "科创50",
+      "exchange": "SSE",
+      "currency": "点",
+      "price_basis": "completed_daily_close",
+      "close": 1329.98,
+      "change": -13.92,
+      "change_pct": -1.04
+    },
+    {
+      "date": "2025-11-26",
       "previous_date": null,
       "ticker": "000852.SS",
       "name": "中证1000",
       "exchange": "CSI",
       "currency": "点",
       "price_basis": "completed_daily_close",
-      "close": 7249.95,
+      "close": 7248.45,
       "change": 0,
       "change_pct": 0
-    },
-    {
-      "date": "2025-11-26",
-      "previous_date": "2025-11-25",
-      "ticker": "000852.SS",
-      "name": "中证1000",
-      "exchange": "CSI",
-      "currency": "点",
-      "price_basis": "completed_daily_close",
-      "close": 7248.45,
-      "change": -1.5,
-      "change_pct": -0.02
     },
     {
       "date": "2025-11-27",
@@ -12529,9 +12517,20 @@
       "close": 6130.16,
       "change": -73.08,
       "change_pct": -1.18
+    },
+    {
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
+      "ticker": "000852.SS",
+      "name": "中证1000",
+      "exchange": "CSI",
+      "currency": "点",
+      "price_basis": "completed_daily_close",
+      "close": 6259,
+      "change": 128.84,
+      "change_pct": 2.1
     }
   ],
   "source": "Tencent/Eastmoney daily index closes (1y)",
-  "generated_at": "2026-12-21T07:17:37.538Z",
-  "warning": "部分A股指数在线更新失败，已使用既有数据: 000001.SS: 腾讯财经: HTTP 501; 东方财富: socket hang up; Yahoo: HTTP 429; 000300.SS: 腾讯财经: HTTP 501; 东方财富: socket hang up; Yahoo: HTTP 429; 000688.SS: 腾讯财经: HTTP 501; 东方财富: socket hang up; Yahoo: HTTP 429; 000852.SS: 腾讯财经: HTTP 501; 东方财富: socket hang up; Yahoo: HTTP 429"
+  "generated_at": "2026-12-21T14:18:32.747Z"
 }
