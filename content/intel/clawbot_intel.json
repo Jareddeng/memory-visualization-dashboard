@@ -20146,6 +20146,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2026-12-27"
+    },
+    {
+      "id": "2026-12-20-semiconductor-packaging-standards",
+      "date": "2026-12-20",
+      "type": "政策事件",
+      "impact": "neutral",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "title": "700项重要国家标准发布，含10项半导体、集成电路标准",
+      "product": "半导体,芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261220183348572800",
+      "summary": "12月20日发布的700项重要国家标准中，包含半导体、集成电路等10项国家标准，主要规范芯片封装与试样方法，以提升芯片封装质量。",
+      "transmission_path": "统一芯片封装与试样方法的国家标准，有助于规范半导体封装测试流程、提升封装质量一致性，中长期利好国内芯片封装测试环节的工艺标准化；短期对存储芯片供需与价格无直接冲击。",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-12-27"
     }
   ]
 }
