@@ -20,6 +20,25 @@
       "review_date": "2027-01-21"
     },
     {
+      "id": "2026-12-22-samsung-hbm4e-dram-line-investment",
+      "type": "重大事件",
+      "impact": "bullish",
+      "date": "2026-12-22",
+      "title": "三星电子拟投资至少20万亿韩元建设HBM4E DRAM生产线",
+      "product": "HBM4E,DRAM",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261222111035054800",
+      "summary": "据金十数据每日存储市场要闻整理，三星电子拟投资至少20万亿韩元建设HBM4E DRAM生产线。同时，三星与SK海力士今年半导体投资预计合计超120万亿韩元，同比增长约60%。三星还计划在美国生产HBM逻辑基底芯片，暂未纳入DRAM晶圆厂建设计划。同日其他要闻包括：DRAM现货市场延续弱势，DDR4主流颗粒报价进一步下跌；集邦咨询下修2027年存储芯片需求预期，NAND Flash或转为供过于求；美光日本广岛工厂扩建计划面临基础设施压力。",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "unpriced",
+      "horizon": "1q",
+      "transmission_path": "三星大规模投资HBM4E产线 → HBM先进产能加速扩张 → 中长期有望缓解HBM供应瓶颈 → 但DDR4现货走弱与TrendForce下修需求预期反映消费端疲软，行业分化加剧",
+      "confidence": "medium",
+      "action": "deep_tracking",
+      "review_date": "2027-01-21"
+    },
+    {
       "id": "2026-12-21-samsung-hbm-share-overtake",
       "type": "行业分析",
       "impact": "neutral",
@@ -208,6 +227,25 @@
       "confidence": "high",
       "action": "deep_tracking",
       "review_date": "2026-12-28"
+    },
+    {
+      "id": "2026-12-21-micron-hynix-margin-gap-narrows",
+      "type": "行业分析",
+      "impact": "neutral",
+      "date": "2026-12-21",
+      "title": "美光与SK海力士营业利润率差距收窄至约1个百分点",
+      "product": "DRAM,NAND,HBM",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261221214604476800",
+      "summary": "Koryo Macro对三大存储巨头财报进行梳理比较。美光最新财季营业利润率达82.9%，高于SK海力士的79.7%，但两者统计周期不一致。按时间最接近的财季比较，美光营业利润率为80.7%，仅比SK海力士高1个百分点。三星电子同期DS部门营业利润率为72.4%。随着存储行业进入上行周期，三家厂商盈利能力均大幅提升，去年同期美光、SK海力士和三星DS部门营业利润率分别为32.3%、46.6%和21.1%，最高与最低差距已从逾25个百分点缩小至约8个百分点。",
+      "importance": "B",
+      "reaction_type": "archive",
+      "pricing_status": "priced",
+      "horizon": "1q",
+      "transmission_path": "存储行业上行周期推动三大原厂盈利水平大幅收敛 → 头部厂商盈利能力趋于均衡 → HBM/DDR5等高端产品技术竞争格局或重塑",
+      "confidence": "high",
+      "action": "archive",
+      "review_date": "2027-01-20"
     },
     {
       "id": "2026-12-20-nio-chip-memory-price-surge",
