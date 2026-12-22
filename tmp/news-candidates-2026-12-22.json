@@ -1,0 +1,21 @@
+[
+  {
+    "id": "2026-12-21-kb-memory-shortage-2028",
+    "date": "2026-12-21",
+    "type": "行业分析",
+    "impact": "bullish",
+    "importance": "B",
+    "reaction_type": "sentiment",
+    "pricing_status": "partial",
+    "horizon": "longer",
+    "title": "KB证券：存储供应短缺将延续至2028年，维持Samsung与SK hynix首选评级",
+    "product": "DRAM,HBM,NAND,存储芯片",
+    "source": "vlsi.kr",
+    "url": "https://www.vlsi.kr/en/kb-memory-shortage-2028-7-facts-en/",
+    "summary": "KB证券12月21日发布报告，论证存储器供应短缺将延续至2028年，维持Samsung电子与SK hynix的买入首选。报告援引：Micron CEO Mehrotra称2028年供应的一半已被长约合同提前锁定；韩国12月1-20日芯片出口达392.79亿美元、同比增长237.3%；通用服务器DRAM客户正转向Samsung与SK hynix争取2027年产能分配。报告承认近期现货价格有所回落，但认为原厂产能仍优先向HBM与服务器DRAM倾斜，通用产品供给紧张未解。",
+    "transmission_path": "头部券商重申短缺延续至2028→修正市场对存储周期提前见顶的定价→Samsung/SK hynix盈利预期与估值获得支撑→韩股存储权重及全球存储产业链风险偏好修复",
+    "confidence": "medium",
+    "action": "watch",
+    "review_date": "2027-01-20"
+  }
+]
