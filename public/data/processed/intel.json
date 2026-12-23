@@ -1,6 +1,25 @@
 {
   "records": [
     {
+      "id": "2026-12-23-sk-hynix-silicon-valley-ai-test",
+      "type": "产业链跟踪",
+      "impact": "bullish",
+      "date": "2026-12-23",
+      "title": "SK海力士拟在硅谷建AI测试设施，加快HBM4定制化存储研发",
+      "product": "HBM4,DRAM,定制化存储",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261223110444222800",
+      "summary": "SK海力士拟在美国硅谷建设AI测试设施，加快定制化存储芯片研发；同时加快HBM4测试设备部署，预计2027年一季度启动新设备导入。此举配合公司在IEDM 2026展示的定制化存储技术方向，指向英伟达等北美AI客户下一代平台（Rubin系列）的HBM4定制需求。",
+      "importance": "B",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "transmission_path": "SK海力士加强美国本土测试与定制化HBM4研发能力 → 缩短与北美AI客户（英伟达等）的协同验证周期 → 巩固其在HBM4世代定制化存储订单份额，对三星HBM追赶形成压制，强化高端HBM供给集中度。",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2026-12-30"
+    },
+    {
       "id": "2026-12-22-ibiden-us-capacity-booked",
       "type": "产业链跟踪",
       "impact": "bullish",
