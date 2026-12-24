@@ -1,68 +1,68 @@
 {
   "source": "Wind 工作簿缓存",
-  "quoteDate": "2026-12-23",
+  "quoteDate": "2026-12-24",
   "quotes": [
     {
       "label": "-8%至-5%虚值期权",
       "kind": "put",
-      "date": "2026-12-23",
-      "underlying": 5994.34,
+      "date": "2026-12-24",
+      "underlying": 6064.37,
       "strike": 5600,
       "contract": "MO2703-P-5600",
-      "moneynessPct": -6.58,
+      "moneynessPct": -7.66,
       "expiry": "2027-03-19",
-      "daysToExpiry": 86,
-      "settlement": 218,
-      "periodCostPct": 3.64,
-      "annualCostPct": 15.44,
-      "delta": -0.3506,
+      "daysToExpiry": 85,
+      "settlement": 185.4,
+      "periodCostPct": 3.06,
+      "annualCostPct": 13.13,
+      "delta": -0.3202,
       "status": "available"
     },
     {
       "label": "-11%至-8%虚值期权",
       "kind": "put",
-      "date": "2026-12-23",
-      "underlying": 5994.34,
+      "date": "2026-12-24",
+      "underlying": 6064.37,
       "strike": 5400,
       "contract": "MO2703-P-5400",
-      "moneynessPct": -9.92,
+      "moneynessPct": -10.96,
       "expiry": "2027-03-19",
-      "daysToExpiry": 86,
-      "settlement": 159.8,
-      "periodCostPct": 2.67,
-      "annualCostPct": 11.31,
-      "delta": -0.2704,
+      "daysToExpiry": 85,
+      "settlement": 133.6,
+      "periodCostPct": 2.2,
+      "annualCostPct": 9.46,
+      "delta": -0.2415,
       "status": "available"
     },
     {
       "label": "-13%至-11%虚值期权",
       "kind": "put",
-      "date": "2026-12-23",
-      "underlying": 5994.34,
+      "date": "2026-12-24",
+      "underlying": 6064.37,
       "strike": 5200,
       "contract": "MO2703-P-5200",
-      "moneynessPct": -13.25,
+      "moneynessPct": -14.25,
       "expiry": "2027-03-19",
-      "daysToExpiry": 86,
-      "settlement": 113,
-      "periodCostPct": 1.89,
-      "annualCostPct": 8,
-      "delta": -0.2021,
+      "daysToExpiry": 85,
+      "settlement": 94.6,
+      "periodCostPct": 1.56,
+      "annualCostPct": 6.7,
+      "delta": -0.1787,
       "status": "available"
     },
     {
       "label": "中证1000股指期货",
       "kind": "future",
-      "date": "2026-12-23",
-      "underlying": 5994.34,
+      "date": "2026-12-24",
+      "underlying": 6064.37,
       "strike": null,
       "contract": "IM2703.CFE",
       "moneynessPct": null,
       "expiry": "2027-03-19",
-      "daysToExpiry": 86,
-      "settlement": 5850.2,
-      "periodCostPct": 2.4,
-      "annualCostPct": 10.21,
+      "daysToExpiry": 85,
+      "settlement": 5916.2,
+      "periodCostPct": 2.44,
+      "annualCostPct": 10.49,
       "delta": null,
       "status": "available"
     }
@@ -4338,6 +4338,10 @@
       {
         "date": "2026-12-23",
         "value": 10.93
+      },
+      {
+        "date": "2026-12-24",
+        "value": 11.3116
       }
     ]
   },
@@ -31030,8 +31034,13 @@
       },
       {
         "date": "2026-12-23",
-        "equity": 496.9056800000001,
-        "bond": 395.11328
+        "equity": 492.82518,
+        "bond": 394.49501
+      },
+      {
+        "date": "2026-12-24",
+        "equity": 492.82518,
+        "bond": 394.49501
       }
     ]
   },
@@ -36301,6 +36310,13 @@
         "top10": 58.9809845261794,
         "top5Rank": 72.4,
         "top10Rank": 79.3
+      },
+      {
+        "date": "2026-12-24",
+        "top5": 43.2296299327409,
+        "top10": 59.0987737684781,
+        "top5Rank": 66.3,
+        "top10Rank": 80
       }
     ]
   }
