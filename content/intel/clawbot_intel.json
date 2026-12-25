@@ -20849,6 +20849,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2027-01-23"
+    },
+    {
+      "id": "2026-12-25-sk-hynix-128l-nand-phaseout",
+      "date": "2026-12-25",
+      "type": "产业链跟踪",
+      "impact": "bullish",
+      "importance": "B",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "title": "SK海力士据悉逐步停产128层NAND，产能转向新一代产品",
+      "product": "NAND,3D NAND",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261225110705084800",
+      "summary": "据金十数据每日存储市场要闻整理，SK海力士据悉正逐步停产128层NAND，产能转向新一代产品。在消费级NAND现货已深度回调、原厂资本开支向HBM与高端DRAM倾斜的背景下，成熟制程NAND供给收缩或加速供需再平衡。",
+      "transmission_path": "原厂主动退出128层成熟NAND产能 → 利基及嵌入式NAND可供给量减少 → 相关现货价格在超跌后获得供给端支撑 → NAND整体供需再平衡进程加快，削弱NAND合约价深度下行风险",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2027-01-01"
     }
   ]
 }

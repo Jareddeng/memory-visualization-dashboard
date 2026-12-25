@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T07:14:12.461Z",
+  "updatedAt": "2026-12-25T04:14:11.343Z",
   "entries": {
     "memory:memory/2026-09-09.md:36:48": {
       "key": "memory:memory/2026-09-09.md:36:48",
@@ -71,6 +71,37 @@
         "tmp/news-candidates",
         "公司名/产品名/代码/技术缩写",
         "cron"
+      ]
+    },
+    "memory:memory/2026-09-09.md:19:44": {
+      "key": "memory:memory/2026-09-09.md:19:44",
+      "path": "memory/2026-09-09.md",
+      "startLine": 19,
+      "endLine": 44,
+      "source": "memory",
+      "snippet": "8. **翻译规则** → 保留英文：公司名/产品名/代码/技术缩写；其余全译中文 9. **ID 生成** → `{date}-{english-slug}`，标题关键词转英文，小写连字符，最多 5 词 10. **review_date** → 默认 date+7 天，长期事件（horizon≥1q）则 +30 天 11. **Yahoo 股票超时** → 明确说明这是正常 fallback 行为，不要 panic ## dedup-and-merge.mjs 容错增强 原脚本在字段缺失时 `throw new Error` 直接崩溃整个流程。 改为：**跳过坏记录 + 输出错误日志**，继续处理有效候选。 已推送修改到 main。 ## Apple-铠侠 NAND LTA 新闻漏抓 **事件：** 苹果与铠侠签署不设上限 NAND 长协（9 月 7-8 日多媒体报道）。 **为什么漏掉：** 搜索关键词盲区。cron 只搜 `DRAM/HBM/NAND/Samsung/Micron...`，没覆盖 `Apple/苹果/Kioxia/铠侠/LTA/客户动态`。 **修复：** - 手动补录到 clawbot_intel.json（id: 2026-09-07-apple-kioxia-lta-nand） - jobs.json 搜索范围增加下游客户动态关键词 - 已推送 `3acde1d` 到 main ## 推送记录 - `a1b2c3d` - fix: repair jobs.json illegal newlines, restore cron schedu",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.36482014060020446,
+      "maxScore": 0.36482014060020446,
+      "firstRecalledAt": "2026-12-25T04:14:11.343Z",
+      "lastRecalledAt": "2026-12-25T04:14:11.343Z",
+      "queryHashes": [
+        "f4e1ea2a9412"
+      ],
+      "recallDays": [
+        "2026-12-25"
+      ],
+      "conceptTags": [
+        "公司名/产品名/代码/技术缩写",
+        "english-slug",
+        "review-date",
+        "dedup-and-merge.mjs",
+        "apple-铠侠",
+        "7-8",
+        "dram/hbm/nand/samsung/micron",
+        "apple/苹果/kioxia/铠侠/lta/客户动态"
       ]
     }
   }
