@@ -20,6 +20,25 @@
       "review_date": "2027-01-01"
     },
     {
+      "id": "2026-12-25-longsys-ai-storage-adaptation",
+      "type": "公司公告",
+      "impact": "neutral",
+      "date": "2026-12-25",
+      "title": "江波龙：端侧AI存储完成多平台主芯片适配，AI Storage Core向机器人企业送样",
+      "product": "DRAM,NAND,存储模组,端侧AI存储",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261225195547479800",
+      "summary": "江波龙12月25日披露机构调研内容：公司端侧AI存储产品已与AMD、高通、紫光展锐、全志科技等众多主芯片厂商完成适配，并已进入全球知名终端客户的导入验证阶段；同时公司以mSSD为高速核心存储介质打造的AI Storage Core，顺序读写速度远超SD与CFexpress Type B等常规存储卡产品，已与全球知名机器人企业开展送样及导入工作，但该业务对公司业绩形成实质性贡献尚需时间。",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "transmission_path": "端侧AI设备与具身机器人量产放量 → 高性能嵌入式/工业级存储需求增长 → 国内存储模组厂商订单与产品结构改善",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-01"
+    },
+    {
       "id": "2026-12-24-sk-hynix-ai-chip-fund",
       "type": "公司公告",
       "impact": "bullish",
@@ -132,6 +151,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2027-01-23"
+    },
+    {
+      "id": "2026-12-24-huaqiangbei-memory-price-swing",
+      "type": "产业链跟踪",
+      "impact": "neutral",
+      "date": "2026-12-24",
+      "title": "华强北存储价格震荡：消费级市场告别单边上涨，渠道价格小幅抬头",
+      "product": "DRAM,NAND,SSD,内存条",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261225095214298800",
+      "summary": "12月24日走访深圳华强北了解到，近期存储产品价格震荡明显：本月前十多天价格有所下滑，最近几日又开始小幅抬头。商家难以准确预测后续价格走势，消费级存储产品已告别前期单边上涨行情，但整体价格仍未回到去年低点——有商家称现在组装一台办公电脑比去年低点贵约1000元。",
+      "importance": "C",
+      "reaction_type": "sentiment",
+      "pricing_status": "unpriced",
+      "horizon": "1w",
+      "transmission_path": "渠道存储现货价格止跌企稳 → 终端整机成本压力边际缓解但仍处高位 → 消费电子与PC出货持续承压",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-12-31"
     },
     {
       "id": "2026-12-23-sk-hynix-silicon-valley-ai-test",
