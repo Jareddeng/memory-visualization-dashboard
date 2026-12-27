@@ -21020,6 +21020,44 @@
       "confidence": "high",
       "action": "deep_tracking",
       "review_date": "2027-01-26"
+    },
+    {
+      "id": "2026-12-25-trump-signs-chip-export-act",
+      "date": "2026-12-25",
+      "type": "政策事件",
+      "impact": "bearish",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "特朗普确认将签署芯片出口管制法案，中方称必将坚决反制",
+      "product": "半导体设备,AI芯片,存储芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261225014847455800",
+      "summary": "据NBC报道，美国总统特朗普（当地时间周四）表示，尽管对法案可能带来的影响存在顾虑，仍将签署国会本周一致通过的《出口管制现代化法案》，不会行使否决权，将在法案送交后尽快签署。法案将赋予国会对先进芯片出口的监管权，要求企业建立芯片追踪机制以打击走私，并要求美国盟友进一步限制出口芯片制造设备。中国外交部12月25日回应称，敦促美方不得推动法案落地生效，否则中方必将坚决反制。",
+      "transmission_path": "法案签署生效→美国对华先进芯片及芯片制造设备出口管制收紧、长臂管辖扩至盟友→中国AI产业获取先进算力受限、合规成本抬升→国产替代与自主可控逻辑强化，但三星/SK海力士在华产能及全球半导体供应链面临不确定性→存储与AI芯片贸易格局重塑",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2026-01-24"
+    },
+    {
+      "id": "2026-12-26-cathie-wood-chip-shortage-persistent",
+      "date": "2026-12-26",
+      "type": "行业分析",
+      "impact": "bullish",
+      "importance": "C",
+      "reaction_type": "sentiment",
+      "pricing_status": "priced",
+      "horizon": "longer",
+      "title": "木头姐：AI革命才刚刚开始，芯片短缺还将持续相当长时间",
+      "product": "AI芯片,存储芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261226224925905800",
+      "summary": "方舟投资（ARK）创始人凯茜·伍德（木头姐）表示，AI革命才刚刚开始，芯片短缺还将持续相当长一段时间。她认为当前AI热潮与20世纪90年代末电信泡沫的关键区别在于：如今是算力短缺，当年则是基础设施过剩，她在社交平台发文称\"电信泡沫以产能过剩告终，今天的AI周期面临不同制约：芯片短缺可能持续存在\"。她预计市场将在2027年开始分化，优胜者与落败者逐渐显现。",
+      "transmission_path": "知名投资者公开发声看好AI周期持续性、唱多芯片短缺逻辑→强化市场对芯片及存储中长期需求的信心→支撑半导体板块估值与情绪，但属观点性信号，对基本面无直接影响",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2026-01-25"
     }
   ]
 }
