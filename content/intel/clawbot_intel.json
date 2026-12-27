@@ -20982,6 +20982,44 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2027-01-23"
+    },
+    {
+      "id": "2026-12-27-sk-hynix-hbm4e-production",
+      "date": "2026-12-27",
+      "type": "重大事件",
+      "impact": "bullish",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "SK海力士宣布量产HBM4E，Omdia称初期更似商用样品",
+      "product": "HBM,DRAM",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261227084855194800",
+      "summary": "SK海力士周日宣布已开始量产其下一代八层HBM4E芯片。Omdia高级首席分析师M.S. Song表示，此次量产似乎旨在向多家客户提供商用样品，而非大批量出货。实际大规模量产将取决于Rubin Ultra后续版本的推出时间，该版本最早可能于2027年下半年开始推出。M.S. Song预计明年三星的HBM出货量将与SK海力士相当。SK海力士的HBM4E芯片采用更先进的第六代10纳米级(1c) DRAM技术，可实现32Gb裸片，存储容量高于其HBM4芯片中使用的前代产品。",
+      "transmission_path": "SK海力士HBM4E量产启动→向多家客户送样验证→带动1c DRAM产能分配向HBM4E倾斜→影响HBM4与HBM4E产品切换节奏→2027年HBM市场供应格局或生变",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2027-01-26"
+    },
+    {
+      "id": "2026-12-27-goldman-storage-price-outlook",
+      "date": "2026-12-27",
+      "type": "行业分析",
+      "impact": "neutral",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "longer",
+      "title": "高盛：今年存储芯片涨约300%，预计2028年转跌",
+      "product": "DRAM,NAND,存储芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261227083524040800",
+      "summary": "高盛发布报告称，受AI数据中心爆发式需求推动，今年全球存储芯片价格上涨约300%。涨价潮持续向消费电子终端传导，受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%。2028年随着新增产能集中释放，存储芯片可能迎来周期性下跌，其中第四季度芯片价格同比跌幅可能达到15%；电脑价格则有望自2027年高点回落约3%。该报告由高盛首席美国经济学家大卫·梅里克团队撰写。",
+      "transmission_path": "高盛存储价格长期预测→影响投资者对存储周期顶部的判断→2028年转跌预期或提前反映在当前估值中→影响原厂扩产节奏与资本配置→影响消费电子终端定价及需求",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2027-01-26"
     }
   ]
 }
