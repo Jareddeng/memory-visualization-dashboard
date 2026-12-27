@@ -21058,6 +21058,44 @@
       "confidence": "medium",
       "action": "watch",
       "review_date": "2026-01-25"
+    },
+    {
+      "id": "2026-12-27-innogrit-ipo-inquiry-response",
+      "date": "2026-12-27",
+      "type": "公司公告",
+      "impact": "neutral",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "title": "英韧科技科创板IPO披露首轮问询回复，持续亏损等情况遭追问",
+      "product": "SSD,存储主控芯片,存储",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261227191228266800",
+      "summary": "12月27日晚间，上交所官网显示英韧科技科创板IPO披露首轮审核问询函回复。英韧科技是数据存储主控芯片与半导体存储产品提供商，主营数据存储主控芯片和固态硬盘（SSD）的研发、设计及销售，覆盖企业级、工业级和消费级应用。公司IPO于2026年6月29日获受理，7月8日进入问询阶段。首轮问询中，业务与技术、市场竞争、持续亏损及前瞻性信息、存货等遭追问。2023—2025年及2026年上半年，公司营收分别约3.58亿、6.25亿、10.34亿、12.23亿元，归母净利润约-3.66亿、-5.4亿、-4.7亿、1.26亿元，拟募资32.33亿元。",
+      "transmission_path": "国产SSD主控芯片厂商推进科创板上市，募资投向主控芯片研发，反映国产存储产业链自主化加速；IPO进展影响国产存储主控赛道竞争格局与资本化预期。",
+      "confidence": "high",
+      "action": "archive",
+      "review_date": "2027-01-03"
+    },
+    {
+      "id": "2026-12-27-demingli-hongqixin-investment",
+      "date": "2026-12-27",
+      "type": "公司公告",
+      "impact": "neutral",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "title": "德明利增资宏祺芯完成工商变更登记，持股7.05%",
+      "product": "存储,存储主控芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261227164557788800",
+      "summary": "德明利披露投资进展公告，公司已与深圳市宏祺芯科技签订增资认购协议、战略合作协议，关联方杜铁军、深圳市铭宏芯企业管理合伙企业已与宏祺芯签订增资认购协议。截至公告披露日，宏祺芯已办理完成本轮融资的工商变更登记手续，本轮融资完成后德明利持股7.054674%。公告称本次投资及战略合作将有助于加强双方\"主控芯片+存储晶圆制造\"的产业链互补优势，共同推动新型存储器规模化量产及产业化落地，助力存储国产替代。",
+      "transmission_path": "存储模组厂商向上游主控芯片与存储晶圆制造环节延伸布局，强化国产存储供应链垂直整合与产能协同，利好国产替代主题，但短期对业绩影响有限。",
+      "confidence": "high",
+      "action": "archive",
+      "review_date": "2027-01-03"
     }
   ]
 }
