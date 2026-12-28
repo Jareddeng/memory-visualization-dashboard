@@ -21096,6 +21096,25 @@
       "confidence": "high",
       "action": "archive",
       "review_date": "2027-01-03"
+    },
+    {
+      "id": "2026-12-27-omdia-hbm-price-forecast",
+      "date": "2026-12-27",
+      "type": "行业分析",
+      "impact": "bullish",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "Omdia：明年HBM供应价格预计上涨50%-90%，英伟达份额降至43%",
+      "product": "HBM",
+      "source": "VLSI Korea Research",
+      "url": "https://www.vlsi.kr/en/nvidia-hbm-43-50-90-factcheck-en/",
+      "summary": "市场研究机构Omdia报告称，受AMD及科技巨头自研定制AI芯片（ASIC）需求增长影响，英伟达占全球HBM总需求份额将从2025年的71%降至2026年的57%，2027年进一步降至43%，两年下降28个百分点。由于供应已通过长期协议锁定，明年HBM供应价格预计比今年高出50%-90%，供应商短期收入受订单波动影响有限。但英伟达需求的不确定性可能在2028年对价格构成下行压力。",
+      "transmission_path": "HBM价格看涨50%-90%直接提升Samsung、SK Hynix、Micron的HBM营收预期和利润率；英伟达份额下降反映ASIC芯片分流需求，长期可能改变HBM客户结构；长协锁量使供应端收入稳定性增强，但2028年价格回落风险需关注。",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2027-01-26"
     }
   ]
 }
