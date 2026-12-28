@@ -21153,6 +21153,25 @@
       "confidence": "medium",
       "action": "watch",
       "review_date": "2027-01-27"
+    },
+    {
+      "id": "2026-12-28-demingli-enterprise-storage-matrix",
+      "date": "2026-12-28",
+      "type": "公司公告",
+      "impact": "neutral",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "title": "德明利披露企业级存储全谱系布局，自研双模SSD主控H3361发布",
+      "product": "SSD,DDR5,企业级存储",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261228195535112800",
+      "summary": "德明利发布投资者关系活动记录表：2026年前三季度企业级存储业务实现销售收入82.37亿元，规模及收入占比进一步提升；公司已构建覆盖企业级SSD、企业级DDR5 RDIMM的全谱系产品矩阵，形成从自研主控芯片、固件算法到方案验证、系统适配的完整技术布局；企业级SATA/PCIe双模SSD主控H3361已正式发布，PCIe 6.0 SSD专项研发稳步推进；企业级产品已进入多家头部互联网厂商、服务器OEM及重点行业客户供应链并实现规模销售，在头部云服务商批量出货的同时逐步向海外市场延伸。",
+      "transmission_path": "国产存储模组厂向企业级市场升级，自研主控+企业级SSD/DDR5 RDIMM放量受益于国内AI服务器与信创需求；企业级模组环节参与者增多，上游原厂企业级颗粒分配竞争加剧。",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-04"
     }
   ]
 }
