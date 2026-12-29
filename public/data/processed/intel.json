@@ -39,6 +39,25 @@
       "review_date": "2027-01-05"
     },
     {
+      "id": "2026-12-29-trendforce-q1-dram-nand-forecast",
+      "type": "行业分析",
+      "impact": "bearish",
+      "date": "2026-12-29",
+      "title": "集邦咨询：预估2027年一季度传统DRAM合约价季增收敛至3%~8%，NAND Flash转为季减3%~8%",
+      "product": "DRAM,NAND,存储芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261229145315988800",
+      "summary": "金十数据12月29日讯，据TrendForce集邦咨询最新存储器产业研究：因国际形势变化，部分地区服务器采购动能明显放缓，同时全球消费产品需求仍处低迷。DRAM领域原厂将扩大HBM生产以消化产能，整体DRAM需求增速放慢，且部分价格受长约（LTA）限制，预计2027年第一季Conventional DRAM合约价格季增幅度收敛至3%~8%；NAND Flash部分预估2027年市场呈现供过于求格局，第一季整体合约价格季减3%~8%。",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "transmission_path": "机构下修存储价格预期→合约价谈判空间收窄，NAND合约价转跌向模组厂与消费电子成本端传导→下游客户由备库转向去库，消费级存储采购进一步放缓，存储原厂涨价叙事降温。",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2027-01-28"
+    },
+    {
       "id": "2026-12-28-citics-q4-electronics-outlook",
       "type": "行业分析",
       "impact": "neutral",
@@ -94,6 +113,25 @@
       "confidence": "high",
       "action": "deep_tracking",
       "review_date": "2027-01-04"
+    },
+    {
+      "id": "2026-12-28-xian-eswin-wafer-expansion",
+      "type": "产业链跟踪",
+      "impact": "neutral",
+      "date": "2026-12-28",
+      "title": "西安奕材拟投资约157亿元扩建两大硅材料基地，布局12英寸半导体硅片",
+      "product": "硅片,晶圆,半导体材料",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261228105538669800",
+      "summary": "金十数据12月28日存储市场要闻：西安奕材拟投资约157亿元扩建两大硅材料基地，布局12英寸半导体硅片，加大国内半导体硅材料产能投入，为本土存储芯片制造提供上游材料配套。",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "unpriced",
+      "horizon": "longer",
+      "transmission_path": "上游硅片产能扩张→国产12英寸硅片自给能力提升→支撑长鑫、长存等本土存储厂扩产，长期缓解材料端供应瓶颈。",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2027-01-27"
     },
     {
       "id": "2026-12-27-sk-hynix-hbm4e-production",
