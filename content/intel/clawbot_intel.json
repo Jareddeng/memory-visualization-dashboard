@@ -21286,6 +21286,25 @@
       "confidence": "high",
       "action": "archive",
       "review_date": "2027-01-05"
+    },
+    {
+      "id": "2026-12-28-memory-pc-bom-cost-surge",
+      "date": "2026-12-28",
+      "type": "产业链跟踪",
+      "impact": "bearish",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "title": "内存占PC BOM成本升至约40%：Q3全球PC销量暴跌22.4%",
+      "product": "DRAM,NAND,SSD",
+      "source": "快科技",
+      "url": "https://news.mydrivers.com/1/1176/1176602.htm",
+      "summary": "快科技12月28日消息：惠普首席财务官Karen Parkhill表示，内存占PC BOM物料成本的比例从年初的15%~18%升至Q4的约40%，若计入SSD硬盘，存储成本估计超过整机成本一半。受涨价抑制，Q3全球PC销量同比暴跌22.4%，2026年全年预计下滑13.9%，2027年预计再跌11.2%；全球手机销量今年预计下滑14%，明年预计下滑12.6%。报道称三星、SK海力士、美光三巨头2026年合计利润超过5300亿美元，存储涨价正从成本端反噬终端需求。",
+      "transmission_path": "存储芯片涨价→PC/手机整机成本大幅上升→终端提价抑制消费需求→PC/手机出货量大幅下滑→消费级DRAM/NAND需求走弱→现货价回落压力向上游传导，高合约价与长协锁定支撑原厂业绩但周期见顶风险累积",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-04"
     }
   ]
 }
