@@ -1,6 +1,25 @@
 {
   "records": [
     {
+      "id": "2026-12-30-samsung-worst-quarter-26-years",
+      "type": "市场消息",
+      "impact": "bearish",
+      "date": "2026-12-30",
+      "title": "Samsung股价创2000年以来最差季度表现，存储盈利前景遭分析师下调",
+      "product": "DRAM,NAND,HBM,存储",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261230114057563800",
+      "summary": "12月30日，外媒分析指出，受市场对AI产业增长持续性及存储芯片盈利前景的担忧影响，Samsung电子股价第三季度以来累计下跌34%，有望创下2000年以来最差季度表现；周三年内最后一个交易日再跌逾2%，SK hynix跌逾3%，季度跌幅有望创2008年以来最大；韩国KOSPI指数同期下跌25%，创26年来最差。尽管两大原厂预计今年仍将实现创纪录盈利，分析师已开始下调2027-2028年盈利预测，主要担忧包括芯片价格走弱、产能扩张及AI基础设施投资增速放缓，市场焦点已从短期盈利转向AI需求及存储高景气周期的可持续性。",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1w",
+      "transmission_path": "AI需求持续性疑虑升温 → 分析师下调Samsung、SK hynix 2027-2028年盈利预测 → 韩股存储权重遭抛售、KOSPI创26年最差季度 → 外资风险偏好收敛，波及美股存储板块（MU、SNDK等）及A股/港股存储链估值",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-06"
+    },
+    {
       "id": "2026-12-29-sk-hynix-shbm-3d-dram-prototype",
       "type": "产业链跟踪",
       "impact": "neutral",
@@ -75,6 +94,25 @@
       "confidence": "high",
       "action": "archive",
       "review_date": "2027-01-05"
+    },
+    {
+      "id": "2026-12-29-samsung-sk-hynix-nand-capex-tightening",
+      "type": "产业链跟踪",
+      "impact": "bearish",
+      "date": "2026-12-29",
+      "title": "NAND价格或已见顶：Samsung与SK hynix据传收紧扩产，转向产线制程升级",
+      "product": "NAND,SSD",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2575810",
+      "summary": "12月29日，据报道援引消息人士及Morgan Stanley供应链调查，Samsung与SK hynix正收紧NAND扩产计划，投资重心由大规模扩充晶圆产能转向升级现有产线。Samsung推进西安X2厂V9 NAND制程转换（约4.5万片/月），并计划在完成西安项目后于平泽P2、P3厂继续V9改造（预计合计7万~8万片/月）；SK hynix计划将清州M15厂改造为先进NAND产线，引入堆叠约370层的V10 NAND（约2万片/月）。市场人士预计NAND合约价2026年Q4见顶，2027年Q1环比下跌0%~5%。产线改造设备导入预计2027年上半年推进，采购订单尚未正式下达。",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "transmission_path": "两大原厂NAND资本开支转向制程升级 → 2027年新增晶圆产能扩张放缓 → 高堆叠NAND所需沉积、刻蚀与检测设备订单结构性受益，土建及大规模扩产链条需求减弱 → NAND bit供给增速受限，部分对冲2027年供过于求与价格下行压力",
+      "confidence": "medium",
+      "action": "deep_tracking",
+      "review_date": "2027-01-28"
     },
     {
       "id": "2026-12-28-citics-q4-electronics-outlook",

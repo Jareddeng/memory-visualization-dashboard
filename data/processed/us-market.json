@@ -138199,7 +138199,8 @@
         }
       ],
       "source": "https://markets.newyorkfed.org/api/rp/results/search.json",
-      "fetchedAt": "2026-12-30T00:17:40.611Z"
+      "fetchedAt": "2026-12-30T00:17:40.611Z",
+      "warning": "SRF 官方接口暂不可用，沿用已保存数据：fetch failed"
     }
   }
 }
