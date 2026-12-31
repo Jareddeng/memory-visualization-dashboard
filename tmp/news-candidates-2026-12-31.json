@@ -1,0 +1,40 @@
+[
+  {
+    "id": "2026-12-30-sk-hynix-asml-duv-order",
+    "date": "2026-12-30",
+    "type": "公司公告",
+    "impact": "bullish",
+    "importance": "A",
+    "reaction_type": "instant",
+    "pricing_status": "partial",
+    "horizon": "1q",
+    "title": "SK Hynix批准向ASML采购65.3亿欧元DUV光刻设备，年内光刻订单合计超21万亿韩元",
+    "product": "DRAM,HBM,NAND,半导体设备",
+    "source": "Reuters",
+    "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/",
+    "summary": "SK Hynix于12月30日在监管文件中披露，董事会当日决议向ASML Netherlands B.V.采购总额65.3亿欧元（约9.31万亿韩元、69.4亿美元）的DUV光刻扫描设备，用于存储半导体生产；设备分约两年交付、最后一台预计2028年12月31日前到位，按到货台数分期付款，金额含安装及改造费用、或随交付安排调整。加上3月披露的11.95万亿韩元EUV订单，公司2026年对ASML设备采购承诺合计约21.26万亿韩元，本次订单约占2025年末总资产的5.3%。公司未披露设备台数与目的地晶圆厂，Omdia估计可支持约20万片/月晶圆产能。",
+    "transmission_path": "提前锁定2027-2028年DUV机台交付档期 → 支撑龙仁新厂与清州M15X等DRAM/HBM/NAND产能扩张 → 中长期存储供给增加、缓解供给紧张 → 压制2028年后价格预期；短期确认AI存储需求可见度与设备紧缺，利好ASML订单能见度。",
+    "confidence": "high",
+    "action": "deep_tracking",
+    "review_date": "2027-01-29"
+  },
+  {
+    "id": "2026-12-30-samsung-xian-nand-test-equipment",
+    "date": "2026-12-30",
+    "type": "产业链跟踪",
+    "impact": "neutral",
+    "importance": "B",
+    "reaction_type": "undervalued",
+    "pricing_status": "partial",
+    "horizon": "1m",
+    "title": "美出口许可续期未决，三星为西安NAND厂订购1570万美元测试设备",
+    "product": "NAND,半导体设备,SSD",
+    "source": "爱集微",
+    "url": "https://wap.seccw.com/Document/detail/id/54248.html",
+    "summary": "据DigiTimes报道，韩国设备商DI于12月28日披露，已从三星（中国）半导体获得一份价值210亿韩元（约1570万美元）的半导体测试设备供应合同，履行期至2027年6月30日，金额约占DI 2025年合并营收的4.8%。时值三星与SK Hynix在华工厂年度美国出口许可证12月31日到期，截至12月29日2027年度续期尚未公布。BIS表示倾向批准维持现有工厂运营所需设备，但不打算批准用于产能扩张或技术升级的设备出货。三星西安厂约占其全球NAND产量40%，正转换为286层V9 NAND生产。",
+    "transmission_path": "出口许可续期不确定性 → 若升级或扩产设备受限，三星西安厂V9 NAND转换与产能提升节奏或延后 → 全球NAND新增供给放缓 → 支撑NAND价格；若按例续期则影响有限。测试设备订单本身显示产线维持正常运营。",
+    "confidence": "medium",
+    "action": "watch",
+    "review_date": "2027-01-06"
+  }
+]
