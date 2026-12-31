@@ -20,6 +20,25 @@
       "review_date": "2027-01-07"
     },
     {
+      "id": "2026-12-31-china-fab-license-expiry",
+      "type": "政策事件",
+      "impact": "neutral",
+      "date": "2026-12-31",
+      "title": "三星西安、SK海力士无锡及大连工厂年度美国设备进口许可证今日到期，2027年续期未确认",
+      "product": "DRAM,NAND",
+      "source": "VLSI Korea",
+      "url": "https://www.vlsi.kr/en/china-fab-license-expiry-2027-en/",
+      "summary": "允许Samsung西安NAND厂与SK海力士无锡DRAM厂、大连NAND厂进口美国制造设备及零部件的年度许可证于2026年12月31日到期。2026年度许可证于2025年12月30日（到期前一天）获批，而截至12月31日上午，2027年度续期尚未获公开确认，韩国产业部与两家厂商称谈判仍在进行、结论预计延至新年。已进口设备可继续运转，但新增设备与零部件进口将停滞；受影响的正是西安286层V9与大连240层以上的制程转换计划（西安占Samsung NAND产能约30~40%，大连占SK海力士 NAND产能约40~45%）。2026年12月通过的新出口管制法案虽有既有外资厂豁免条款，但不涵盖核心设备更换，亦不自动续期年度许可证。",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "transmission_path": "年度设备许可证到期且续期未确认→中国境内韩系工厂制程升级与维护备件进口受阻→若僵局延续数季度，西安/大连NAND先进制程转换延迟→中国市场份额向YMTC让渡、全球NAND/DRAM供给弹性下降→供需天平偏向紧俏，利好价格但不利Samsung/SK海力士成本与份额；若快速获批则利空价格。续期结果是关键变量，市场尚未充分定价。",
+      "confidence": "medium",
+      "action": "deep_tracking",
+      "review_date": "2027-01-30"
+    },
+    {
       "id": "2026-12-30-samsung-worst-quarter-26-years",
       "type": "市场消息",
       "impact": "bearish",
@@ -151,6 +170,25 @@
       "confidence": "high",
       "action": "alert",
       "review_date": "2027-01-06"
+    },
+    {
+      "id": "2026-12-30-semianalysis-dram-margin-resilience",
+      "type": "行业分析",
+      "impact": "bullish",
+      "date": "2026-12-30",
+      "title": "SemiAnalysis：DRAM原厂毛利率约92%，即使价格腰斩仍能保持80%以上",
+      "product": "DRAM,HBM",
+      "source": "DieSignal/SemiAnalysis",
+      "url": "https://diesignal.com/articles/dram-makers-could-weather-a-50-price-drop-with-80-margins",
+      "summary": "半导体研究机构SemiAnalysis在12月30日播客中指出，当前commodity DRAM毛利率约92%，即使DRAM价格下降50%，原厂毛利率仍将保持在80%以上，显示存储巨头盈利对价格回调的缓冲远超市场预期。该机构同时披露：SK海力士已于12月27日提前启动下一代HBM4E量产；Micron FY2027 Q1（截至12月3日）公司整体毛利率86.7%，数据中心与移动/客户端部门约90%；TrendForce预计2027年一季度commodity DRAM合约价环比上涨3~8%、NAND下跌3~8%；SanDisk出货容量同比下降20%但收入同比增长320%至58.3亿美元（每GB收入+450%）；TrendForce预计2027年全球AI服务器出货量增长28~29%。12月30日Micron连续第八个交易日下跌。",
+      "importance": "B",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "transmission_path": "SemiAnalysis测算揭示DRAM原厂极高的利润安全垫→市场当前按周期见顶逻辑压缩存储股估值→若价格回调不改80%+毛利格局，则盈利下修幅度或远小于股价隐含预期→存储巨头估值存在修复空间；需跟踪一季度合约价谈判与AI服务器出货兑现情况。",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2027-01-29"
     },
     {
       "id": "2026-12-29-sk-hynix-shbm-3d-dram-prototype",
