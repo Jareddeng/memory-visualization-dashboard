@@ -21495,6 +21495,25 @@
       "confidence": "medium",
       "action": "archive",
       "review_date": "2027-01-07"
+    },
+    {
+      "id": "2026-12-29-nvidia-hbm-demand-share-below-50",
+      "date": "2026-12-29",
+      "type": "行业分析",
+      "impact": "neutral",
+      "importance": "B",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "longer",
+      "title": "Omdia预测2027年Nvidia占HBM需求份额降至43%跌破五成，Samsung有望超越SK Hynix出货量",
+      "product": "HBM",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html",
+      "summary": "据Omdia于12月27日发布的报告，Nvidia占全球HBM需求的份额预计从2025年的71%、2026年的57%降至2027年的43%，跌破50%，原因是Google、Amazon、Microsoft等自研ASIC芯片以及AMD自研AI芯片扩大HBM采购；Omdia预计定制HBM市场将随HBM4E起量而真正打开。DigiTimes报道称，竞争对手AI芯片开发商扩大采购为Samsung Electronics超越SK Hynix的HBM出货量创造机会：Samsung正扩大与AMD、Google、OpenAI、Anthropic的合作并寻求与Broadcom战略合作，SK Hynix则加强与Microsoft、AWS绑定，并与TSMC结盟先进封装、采用Intel EMIB-T封装。Omdia同时预计2027年HBM供应价格将比2026年高出50%~90%，供给紧缺持续。",
+      "transmission_path": "ASIC客户HBM需求占比上升→HBM需求结构从Nvidia单一主导转向多元化→Samsung凭ASIC客户订单增量争夺出货份额→SK Hynix在Nvidia链的份额与议价优势被稀释→2027年HBM供给仍紧缺、价格维持高位，但供应商格局重排，需跟踪两大原厂HBM4E客户认证与订单分配。",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2026-01-28"
     }
   ]
 }
