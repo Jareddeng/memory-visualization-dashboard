@@ -1,6 +1,25 @@
 {
   "records": [
     {
+      "id": "2026-12-31-xintianxia-hkex-ipo",
+      "type": "重大事件",
+      "impact": "neutral",
+      "date": "2026-12-31",
+      "title": "代码型闪存厂商芯天下登陆港交所，融资约5.22亿港元",
+      "product": "NOR Flash,存储芯片",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261231111255794800",
+      "summary": "代码型闪存（NOR Flash）厂商芯天下12月31日登陆港交所主板，全球发售融资约5.22亿港元，为存储芯片设计企业登陆港股市场的最新一例。",
+      "importance": "C",
+      "reaction_type": "archive",
+      "pricing_status": "unpriced",
+      "horizon": "1m",
+      "transmission_path": "存储芯片设计公司上市融资→补充研发与运营资金→利基存储赛道资本化进程加速。",
+      "confidence": "medium",
+      "action": "archive",
+      "review_date": "2027-01-07"
+    },
+    {
       "id": "2026-12-30-samsung-worst-quarter-26-years",
       "type": "市场消息",
       "impact": "bearish",
@@ -112,6 +131,25 @@
       "transmission_path": "出口许可续期不确定性 → 若升级或扩产设备受限，三星西安厂V9 NAND转换与产能提升节奏或延后 → 全球NAND新增供给放缓 → 支撑NAND价格；若按例续期则影响有限。测试设备订单本身显示产线维持正常运营。",
       "confidence": "medium",
       "action": "watch",
+      "review_date": "2027-01-06"
+    },
+    {
+      "id": "2026-12-30-samsung-apple-mobile-dram-hike",
+      "type": "产品数据",
+      "impact": "bullish",
+      "date": "2026-12-30",
+      "title": "三星向苹果提出移动DRAM涨价约30%，苹果已接受",
+      "product": "DRAM,LPDDR,移动存储",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261231103554254800",
+      "summary": "据韩国《首尔经济日报》援引群智咨询（Sigmaintell）报道，三星电子要求将供应苹果的移动DRAM价格上调约30%，苹果已接受涨价；主要存储厂商将更多产能转向利润率更高的HBM与服务器DDR5，移动DRAM供应趋紧。群智咨询预计2027年一季度4GB LPDDR4X与12GB LPDDR5X合约价将分别环比上涨21%和13%；同期256GB UFS 3.1闪存合约价预计环比下跌8%。报道还称SK海力士在移动DRAM供货谈判中亦提出涨价，已有客户愿意接受。",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "transmission_path": "原厂产能向HBM/服务器DDR5倾斜→移动DRAM供应趋紧→下游大客户（苹果）接受约30%涨价→2027年一季度移动DRAM合约价环比大涨→手机终端成本上升、厂商转向去库存。",
+      "confidence": "high",
+      "action": "alert",
       "review_date": "2027-01-06"
     },
     {
