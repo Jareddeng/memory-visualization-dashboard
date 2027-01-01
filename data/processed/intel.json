@@ -134,6 +134,25 @@
       "review_date": "2027-01-30"
     },
     {
+      "id": "2026-12-31-samsung-high-na-euv-dram",
+      "type": "产业链跟踪",
+      "impact": "neutral",
+      "date": "2026-12-31",
+      "title": "三星拟2027年验证High-NA EUV，瞄准2028年业界首家量产DRAM",
+      "product": "DRAM,High-NA EUV,光刻设备",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/31/news-samsung-reportedly-plans-high-na-euv-validation-in-2027-targets-industry-first-dram-mass-production-in-2028/",
+      "summary": "据Chosun Biz援引行业消息人士报道，Samsung计划成为全球首家在DRAM量产中导入High-NA EUV光刻的厂商：2027年集中验证设备性能、良率与生产效率，2028年实现量产，以简化日益复杂的低10nm节点DRAM制造流程。Samsung已于2025年3月在华城园区安装首台High-NA EUV研发系统，预计2027-2028年再采购2-3台，合计成本约1.1万亿-1.65万亿韩元。每台设备约4亿美元（ASML独家供应，约为普通EUV设备两倍价格）。据The Elec，SK hynix同样设定2028年将High-NA EUV导入DRAM量产的目标，已于2025年9月在利川M16厂安装ASML量产级EXE:5200B。High-NA EUV焦深更浅，需更薄光刻胶，晶圆翘曲易致缺陷，量产取决于良率与生产效率能否抵消高昂设备成本。",
+      "importance": "B",
+      "reaction_type": "undervalued",
+      "pricing_status": "partial",
+      "horizon": "longer",
+      "transmission_path": "三星若2028年率先量产High-NA EUV DRAM，可简化多重曝光工序、降低套刻误差与制造成本，提升先进DRAM位密度与竞争力→改变三星与SK hynix、Micron在DRAM/HBM领域的竞争格局；同时2027-2028年存储原厂对High-NA EUV设备的采购将直接增厚ASML高端设备订单。",
+      "confidence": "medium",
+      "action": "deep_tracking",
+      "review_date": "2027-01-30"
+    },
+    {
       "id": "2026-12-30-samsung-worst-quarter-26-years",
       "type": "市场消息",
       "impact": "bearish",
