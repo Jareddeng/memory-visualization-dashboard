@@ -21628,6 +21628,44 @@
       "confidence": "high",
       "action": "archive",
       "review_date": "2027-01-08"
+    },
+    {
+      "id": "2026-12-30-amec-primo-nanova-2000-chambers",
+      "date": "2026-12-30",
+      "type": "公司公告",
+      "impact": "neutral",
+      "importance": "B",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "中微公司Primo Nanova系列12英寸ICP刻蚀设备全球出货突破2000反应腔",
+      "product": "半导体设备,DRAM,NAND",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261230150044345800",
+      "summary": "中微公司12月30日宣布，其自主研发的Primo Nanova系列12英寸电感耦合等离子体（ICP）刻蚀设备全球出货已突破2000个反应腔。该设备面向逻辑芯片及DRAM、3D NAND存储芯片的刻蚀工艺，搭载自主知识产权的低电容耦合3D线圈与多区动态温控静电吸盘等技术，支撑多代先进工艺节点量产。",
+      "transmission_path": "国产刻蚀设备出货规模上台阶→存储与逻辑产线国产化率提升→缓解国内DRAM/3D NAND扩产的设备供给约束→长期影响全球存储产能格局",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-29"
+    },
+    {
+      "id": "2026-12-31-nvidia-semco-67b-substrate-investment",
+      "date": "2026-12-31",
+      "type": "产业链跟踪",
+      "impact": "bullish",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "英伟达拟向三星电机投资67.45亿美元扩大基板产能",
+      "product": "HBM,先进封装,基板",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20261231142000349800",
+      "summary": "据韩国经济日报报道，英伟达计划向三星电机投资合计约9万亿韩元（约合67.45亿美元），扩大其位于世宗市和釜山市的基板生产产能，其中世宗工厂约7万亿韩元、釜山工厂约2万亿韩元，双方预计2027年1月签署协议。距双方2026年11月达成共同投资建设基板工厂的协议仅两个月，投资规模与具体范围便已浮出水面；三星电机计划最早于2027年一季度启动新工厂建设，目标2029年投入运营。",
+      "transmission_path": "AI芯片需求向封装基板环节传导→英伟达以大额投资锁定三星电机基板产能→先进封装/基板供应瓶颈缓解预期→支撑HBM与AI加速器出货放量",
+      "confidence": "medium",
+      "action": "watch",
+      "review_date": "2027-01-30"
     }
   ]
 }
