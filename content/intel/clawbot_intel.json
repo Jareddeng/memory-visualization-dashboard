@@ -21609,6 +21609,25 @@
       "confidence": "high",
       "action": "watch",
       "review_date": "2027-01-30"
+    },
+    {
+      "id": "2027-01-01-korea-record-exports-semiconductors",
+      "date": "2027-01-01",
+      "type": "行业分析",
+      "impact": "neutral",
+      "importance": "B",
+      "reaction_type": "archive",
+      "pricing_status": "priced",
+      "horizon": "1m",
+      "title": "韩国2026年出口额创1.193万亿美元纪录，半导体占比超40%",
+      "product": "DRAM,HBM,NAND,存储芯片,半导体",
+      "source": "金十数据",
+      "url": "https://flash.jin10.com/detail/20270101082010933800",
+      "summary": "韩国贸易、工业和资源部1月1日公布初步数据：受全球半导体需求强劲推动，2026年韩国出口额增长68.2%至创纪录的1.193万亿美元；12月出口额同比增长一倍以上至1413亿美元，增幅高于市场预期；全年贸易顺差4048.3亿美元。半导体出货占韩国商品出口总额比重超过40%；受AI芯片需求强劲推动，三星电子和SK海力士2026年连续多个季度创下历史最高盈利纪录。韩国年度出口额于11月首次突破1万亿美元，成为全球第四个达到此规模的国家。",
+      "transmission_path": "AI芯片需求强劲 → 三星/SK海力士连续多季创纪录盈利、半导体占韩国出口超40% → 2026年韩国出口创1.193万亿美元纪录；高基数下2027年出口增速与存储价格周期高度绑定，需跟踪12月以后的价格拐点信号",
+      "confidence": "high",
+      "action": "archive",
+      "review_date": "2027-01-08"
     }
   ]
 }
