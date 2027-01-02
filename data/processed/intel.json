@@ -39,6 +39,25 @@
       "review_date": "2027-01-31"
     },
     {
+      "id": "2027-01-01-ddr5-nand-contract-drop",
+      "type": "产品数据",
+      "impact": "bearish",
+      "date": "2027-01-01",
+      "title": "12月DDR5合约价环比下跌9.8%至46美元，NAND两个月累计跌逾20%",
+      "product": "DRAM,NAND,DDR5",
+      "source": "富途资讯",
+      "url": "https://news.futunn.com/post/1008718859",
+      "summary": "据《首尔经济日报》援引DRAMeXchange数据，2026年12月DDR5 16Gb芯片平均固定合约价为46美元，环比下跌9.8%；通用型DDR4合约价与上月持平，结束此前连续八个月上涨。NAND跌势更急：通用型MLC NAND 12月合约价环比下跌13.92%，较10月累计下跌20.8%。行业人士表示当前存储芯片行情为'纸牌屋'，库存高企叠加PC市场需求放缓，PC制造商正与原厂协商削减2027年采购量。",
+      "importance": "A",
+      "reaction_type": "instant",
+      "pricing_status": "partial",
+      "horizon": "1m",
+      "transmission_path": "合约价实际转跌→原厂Q1定价与利润承压→存储股估值逻辑从'涨价'切换为'去库存'；PC OEM削减采购→通用DRAM/NAND库存周期拉长",
+      "confidence": "high",
+      "action": "alert",
+      "review_date": "2027-01-08"
+    },
+    {
       "id": "2026-12-31-xintianxia-hkex-ipo",
       "type": "重大事件",
       "impact": "neutral",
