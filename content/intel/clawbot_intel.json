@@ -21723,6 +21723,25 @@
       "confidence": "high",
       "action": "alert",
       "review_date": "2027-01-08"
+    },
+    {
+      "id": "2026-12-31-xiaomi-lu-weibing-memory-price-rise",
+      "date": "2026-12-31",
+      "type": "市场消息",
+      "impact": "bullish",
+      "importance": "C",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "小米总裁卢伟冰：行业共识2027年内存价格将继续上涨，Q3为从业以来最难一季",
+      "product": "DRAM,NAND,移动内存",
+      "source": "澎湃新闻",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34826295",
+      "summary": "12月31日，小米集团合伙人、总裁卢伟冰在微博发布2026年终总结，将内存价格走势列为2027年头号关注话题，称行业已形成普遍共识——新一年内存价格还会持续上涨；其表示2026年第三季度是从业以来最难的一季，AI推高内存需求带来的成本压力“史无前例”，小米手机业务已扛住内存暴涨压力。",
+      "transmission_path": "头部手机厂商（小米）公开确认2027年内存涨价共识→终端厂商成本压力延续、手机售价维持上行通道→消费级存储需求端被动接受涨价、换机周期拉长→存储原厂对消费级客户议价能力维持强势",
+      "confidence": "high",
+      "action": "watch",
+      "review_date": "2027-01-30"
     }
   ]
 }
