@@ -21685,6 +21685,25 @@
       "confidence": "medium",
       "action": "deep_tracking",
       "review_date": "2027-01-30"
+    },
+    {
+      "id": "2027-01-01-us-chip-export-law-effective",
+      "date": "2027-01-01",
+      "type": "政策事件",
+      "impact": "neutral",
+      "importance": "A",
+      "reaction_type": "sentiment",
+      "pricing_status": "partial",
+      "horizon": "1q",
+      "title": "美国S.6088出口管制法1月1日生效：AI芯片与HBM设备对华管制升格为法律",
+      "product": "HBM,DRAM,半导体设备",
+      "source": "VLSI Korea",
+      "url": "https://www.vlsi.kr/en/daily-silicon-2027-01-01-en/",
+      "summary": "《2026年出口管制现代化法案》(S.6088)于2027年1月1日在特朗普未签署的情况下正式生效成为法律。法案将此前行政层面的对华AI芯片出口限制写入成文法：最高级别AI芯片（含NVIDIA Blackwell级）至少18个月内不得向关注国家出口；H200级纳入逐单许可；云端远程访问受控算力需许可证；HBM等先进计算相关产品的制造设备对华销售与服务受限（MATCH Act）；民事罚款上限由30万美元提高至120万美元。后续节点：BIS须在60天内（约3月2日）出台远程访问规则，150天内完成盟友协调认证。韩国厂商在华现有工厂获得一定豁免空间，但扩产与服务范围定义仍待实施细则。",
+      "transmission_path": "法律生效→对华AI芯片与HBM制造设备管制由行政规则升格为国会立法、撤销难度加大→中国获取先进AI芯片与HBM设备受限、国产替代与囤货需求上升→韩国存储大厂在华既有产能暂获豁免但扩产审批不确定性增加→中期半导体供应链区域化加速。",
+      "confidence": "high",
+      "action": "deep_tracking",
+      "review_date": "2027-01-31"
     }
   ]
 }
